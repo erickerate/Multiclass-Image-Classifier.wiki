@@ -22,5 +22,5 @@ As especificações de hardware recomendadas para garantir um bom desempenho do 
 
 ![Especificações](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Especifica%C3%A7%C3%B5es%20-%20Sistema%20de%20vis%C3%A3o%20computacional%202.png)
 
-Destaca-se as especificações de CPU, GPU e memória RAAM como indicativo de custo adicional para a utilização do sistema de visão computacional 2. O sistema desenvolvido neste trabalho se beneficia de um hardware robusto como descrito na figura acima, porém não exige tal configuração para o seu funcionamento.
+Destaca-se as especificações de CPU, GPU e memória RAAM como indicativo de custo adicional para a utilização do sistema de visão computacional 2. O sistema desenvolvido neste trabalho se beneficia de um hardware robusto como descrito na figura acima, porém não exige tal configuração recomendada para o seu funcionamento.
 
