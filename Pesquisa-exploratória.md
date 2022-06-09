@@ -20,3 +20,7 @@ O software de classificação de imagens multiclasse implementado por este siste
 
 As especificações de hardware recomendadas para garantir um bom desempenho do classificador de imagens são apresentadas na figura a seguir. Além disso, a licença vitalícia deste sistema é em torno de R$70.000,00  com suporte técnico ao cliente.
 
+![Especificações](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Especifica%C3%A7%C3%B5es%20-%20Sistema%20de%20vis%C3%A3o%20computacional%201.png)
+
+Destaca-se as especificações de CPU, GPU e memória RAAM como indicativo de custo adicional para a utilização do sistema de visão computacional 3. O sistema desenvolvido neste trabalho se beneficia de um hardware robusto como descrito na figura acima, porém não exige tal configuração para o seu funcionamento.
+
