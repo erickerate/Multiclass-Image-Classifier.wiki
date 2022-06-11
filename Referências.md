@@ -1,3 +1,0 @@
-<sup>[1](#myfootnote1)</sup>
-
-<a name="myfootnote1">1</a>: Referência 1
