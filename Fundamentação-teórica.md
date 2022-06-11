@@ -68,11 +68,57 @@ Da mesma forma, cada uma das unidades de saída zc computam netk como sendo o pr
 
 Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante.
 
-![f1]
-[f1]: http://chart.apis.google.com/chart?cht=tx&chl=m=\frac{m_0}{\sqrt{1-{\frac{v^2}{c^2}}}}
+<img src="https://latex.codecogs.com/gif.latex?\Delta w_m_n=-\eta\ \frac{\partial J}{\partial w_m_n} \ \ \ \ \ \ \ \ (Eq. \ 2)" /> 
+
+Onde:
+* <img src="https://latex.codecogs.com/gif.latex?\Delta w_m_n" /> é o gradiente da unidade _n_ da camada _m_;
+* <img src="https://latex.codecogs.com/gif.latex?\eta" /> é a taxa de aprendizagem, onde diz respeito ao tamanho relativo da mudança nos pesos;
+* <img src="https://latex.codecogs.com/gif.latex?\partial J" /> é a derivada da função custo;
+* A derivada parcial de <img src="https://latex.codecogs.com/gif.latex?\partial J" /> em relação à <img src="https://latex.codecogs.com/gif.latex?\partial w_m_n" /> diz respeito a quanto uma mudança em <img src="https://latex.codecogs.com/gif.latex?\partial w_m_n" /> afeta <img src="https://latex.codecogs.com/gif.latex?\partial J" />
 
 
-<sup>[[12]](#ref12)</sup>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ***
 
