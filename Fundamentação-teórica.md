@@ -218,6 +218,45 @@ FIGURA 8 - CAMADAS DA ARQUITETURA CNN
 
 ![CAMADAS DA ARQUITETURA CNN](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Camadas%20da%20arquitetura%20CNN.png)
 
+Nas camadas convolucionais, a operação matemática de convolução é realizada entre a imagem de entrada e um filtro de um determinado tamanho. Este filtro é formado por pesos inicializados aleatoriamente, atualizando-se a cada nova entrada durante o processo. Ao aplicar o filtro sobre a imagem de entrada com stride (passos) de tamanho n, o produto escalar é obtido entre o filtro e as coordenadas espaciais da imagem de entrada em relação ao tamanho e posição do passo do filtro, denominado como mapa de recursos<sup>[[15]](#ref15)</sup>.
+
+As camadas de pooling são responsáveis por diminuir o tamanho do mapa de recursos convoluído para reduzir os custos computacionais. Portanto, assim como na convolução, é escolhido um filtro a ser aplicado por toda a saída da camada anterior, responsável por resumir toda a informação em um único valor através de métodos conhecidos como Sumarização.
+
+Por fim, as camadas totalmente conectadas recebem as saídas das camadas anteriores e suas saídas são N neurônios, com N sendo a quantidade de classes do seu modelo para realizar a tarefa de classificação.
+
+Após a conceituação das características de uma CNN, deu-se início a abordagem das redes neurais residuais.
+
+## Redes Residuais
+
+De acordo com <sup>[[16]](#ref16)</sup>, a intuição por trás da utilização de uma rede neural profunda é que as múltiplas camadas ocultas proporcionam uma vantagem conveniente em aprender a resolver problemas complexos de reconhecimento de padrões. No entanto, à medida que múltiplas camadas ocultas são adicionadas às redes neurais, o seu desempenho pode saturar e eventualmente degradar.
+
+Este fenômeno é conhecido como problema de Vanishing Gradient (gradiente de fuga). Este problema dificulta o aprendizado e o ajuste dos parâmetros das camadas anteriores da rede, pois o processo de determinação do gradiente e envio de volta para a próxima camada ocultada ocorre até que a camada de entrada seja alcançada. Com o gradiente tornando-se menor à medida que atinge as camadas próximas à extremidade de entrada do modelo, os pesos e vieses destas camadas serão atualizados muito vagarosamente ou permanecerão os mesmos. Com isso, o treinamento do modelo não convergirá e a precisão começará degradar lentamente<sup>[[17]](#ref17)</sup>.
+
+Para <sup>[[18]](#ref18)</sup>, existem vários métodos que ajudam a superar do gradiente de fuga, como Hierarquia de vários níveis, memória de longo prazo e redes neurais residuais.
+
+As redes neurais residuais não foram introduzidas para resolver o problema do gradiente de fuga, mas possuem uma característica que as diferenciam das outras redes neurais – as conexões residuais. Através destas conexões, uma técnica chamada de “pular conexões” é utilizada para transmitir informações das camadas anteriores do modelo para camadas posteriores, conforme ilustra a FIGURA 9<sup>[[19]](#ref19)</sup> a seguir. A possibilidade de saltar conexões trás o benefício de pular as camadas da rede que estão prejudicando o desempenho do modelo. 
+
+FIGURA 9 - TIPOS DE BLOCOS RESIDUAIS
+
+![TIPOS DE BLOCOS RESIDUAIS](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Tipos%20de%20blocos%20residuais.png)
+
+A FIGURA 9 exibe os tipos de conexões residuais. O esquema esquerdo retrata o funcionamento do bloco Identidade, onde o mesmo transpõe diretamente o resíduo à saída, enquanto o esquema direito retrata o bloco Convolucional responsável por realizar uma convolução seguida de Normalização em lote no resíduo antes de adicioná-lo à saída.
+
+Concluída a revisão teórica das redes neurais artificiais, segue-se para a teoria estatística utilizada neste trabalho.
+
+## Capabilidade de processo
+
+De acordo com <sup>[[20]](#ref20)</sup>, a análise da Capabilidade de Processo é um procedimento para avaliar a condição de um processo em atender às especificações de determinada característica. Afirma ainda que esta análise visa determinar o comportamento do processo, de modo que as tolerâncias de cada projeto possam ser satisfeitas com os recursos disponíveis, ou então, na especificação de características de novos equipamentos produtivos ou na comparação de processos com diferentes equipamentos.
+
+Em termos matemáticos, a análise da Capabilidade de Processo é desenvolvida mediante a aplicação de técnicas estatísticas que permitem determinar o modelo probabilístico da saída do processo, sua dispersão e localização, tendo como referência os limites de tolerância especificados em projeto. Com base neste modelo, é possível realizar inferências que descrevam adequadamente o seu comportamento<sup>[[20]](#ref20)</sup>.
+
+A capabilidade pode ser especificada por meio de índices que quantificam o nível de desempenho do processo em atender as especificações de projeto. Neste trabalho, empregou-se o Índice de Capacidade Potencial – Cp, definido como uma medida de capacidade que não considera a localização do processo no campo de tolerância. É determinado pelo quociente entre a dimensão  da faixa de tolerância especificada e a variação do natural do processo, definida pela amplitude de seis desvios-padrão do processo, como denota a Equação 16 a seguir.
+
+O emprego da capabilidade neste projeto tem como objetivo atender a demanda do controle estatístico de processo na indústria. 
+
+
+
+
 
 
 
@@ -281,5 +320,18 @@ FIGURA 8 - CAMADAS DA ARQUITETURA CNN
 <div>
      <a name="ref15">[15]</a>: BOESCH, G. Deep Neural Network: Os 3 Tipos Populares (MLP, CNN e RNN). viso.ai. Disponivel em: <https://viso.ai/deep-learning/deep-neural-network-three-popular-types/>.
 </div>
-
-
+<div>
+     <a name="ref16">[16]</a>: EAM, G. L. Introdução à Resnet ou Rede Residual. Great Learning, 2020. Disponivel em: <https://www.mygreatlearning.com/blog/resnet/>. Acesso em: 22 maio 2022.
+</div>
+<div>
+     <a name="ref17">[17]</a>: CAPÍTULO 33 – Por que as Redes Neurais Profundas São Difíceis de Treinar. Deep Learning Book. Disponivel em: <https://www.deeplearningbook.com.br/por-que-as-redes-neurais-profundas-sao-dificeis-de-treinar/>. Acesso em: 22 maio 2022.
+</div>
+<div>
+     <a name="ref18">[18]</a>: VERMA, Y. Resolvendo o problema do gradiente que desaparece: um guia para iniciantes. Analytics India Magazine, 2021. Disponivel em: <https://analyticsindiamag.com/addressing-the-vanishing-gradient-problem-a-guide-for-beginners/>. Acesso em: 23 maio 2022.
+</div>
+<div>
+     <a name="ref19">[19]</a>: RESIDUAL Networks (ResNet). Dive into Deep Learning. Disponivel em: <https://d2l.ai/chapter_convolutional-modern/resnet.html>. Acesso em: 23 maio 2022.
+</div>
+<div>
+     <a name="ref20">[20]</a>: BAYEUX, C. Análise da capabilidade de processos. Centro de qualidade, segurança e produtividade, abr. 2001. Disponivel em: <https://www.qsp.org.br/biblioteca/pdf/analise.pdf>.
+</div>
