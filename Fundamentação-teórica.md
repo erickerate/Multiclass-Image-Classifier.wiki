@@ -24,7 +24,6 @@ Os autores propuseram um modelo artificial matemático baseado nos neurônios bi
 Conforme ilustra a FIGURA 2<sup>[[2]](#ref2)</sup> a seguir, o neurônio artificial é uma estrutura lógico-matemática que procura simular a forma, o comportamento e as funções de um neurônio biológico, conforme descrito na sessão anterior. A grosso modo, pode-se associar os dendritos aos sinais entrada, o corpo celular ao neurônio junto a sua função de ativação e o axônio à saída.
 
 FIGURA 2 - MODELO DO NEURÔNIO ARTIFICIAL PROPOSTO POR MCCULLOCH E PITTS 
-
 ![Modelo de neurônio artificial](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Modelo%20de%20neur%C3%B4nio%20artificial.png)
 
 Os dendritos são os sinais de entrada, cujas ligações com o corpo celular, associadamente chamado de neurônio artificial, são realizadas através de canais de comunicação que estão associados à um determinado peso sináptico. Os estímulos captados pelas entradas são processados pelo neurônio artificial e o limiar de ativação do neurônio biológico é substituído pela função de transferência<sup>[[1]](#ref2)</sup>.
@@ -38,7 +37,6 @@ Com a definição do neurônio artificial, deu-se início às pesquisas sobre as
 As Redes Neurais Artificiais (RNA) são sistemas paralelos distribuídos, compostos por neurônios dispostos em uma topologia com várias camadas, que podem ser classificadas em: camadas de entrada, onde os padrões do exterior são expostos à rede; camada oculta, onde é feito o processamento; e a camada de saída, onde o resultado do processamento é apresentado. As diferentes possibilidades de conexões entre as camadas de neurônios podem gerar diversas topologias ou arquiteturas distintas<sup>[[1]](#ref2)</sup>. A FIGURA 3<sup>[[2]](#ref2)</sup> a seguir representa um destes tipos de topologias, na qual a Rede Neural Artificial possui apenas uma cada oculta.
 
 FIGURA 3 - REDE NEURAL ARTIFICIAL COM UMA CAMADA OCULTA
-
 ![Rede neural artificial com uma camada oculta](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Rede%20neural%20artificial%20com%20uma%20cama%20oculta.png)
 
 As redes neurais possuem dois modos de operação, conhecidos como Feedforward e Propagation, conforme ilustra a FIGURA 4 a seguir
@@ -62,7 +60,6 @@ Com isso, torna-se possível para as RNA’s resolver problemas complexos, em es
 De acordo com <sup>[[12]](#ref12)</sup>, a classe de soluções que podem ser obtidas de redes neurais com duas camadas não é suficiente em aplicações exigentes, pois há muitos problemas para os quais estes discriminantes lineares são insuficientes para induzir ao erro mínimo. Alternativamente, dado um número adequado de camadas ocultas com suas respectivas unidades, pode-se implementar limites de decisão arbitrários, conforme ilustra a FIGURA 5<sup>[[12]](#ref12)</sup> a seguir.
 
 FIGURA 5 - DISCRIMINANTES
-
 ![Discriminantes](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Discriminantes.png)
 
 A dificuldade em aproximar qualquer função não linear consiste em encontrar os parâmetros corretos desta função. Um dos métodos mais populares para estimar os parâmetros das redes neurais multicamadas de forma supervisionada é baseado em gradiente descendente em erro – o algoritmo de retropropagação. Este método consiste em designar como os parâmetros das camadas ocultas devem ser aprendidos de forma a aproximar a saída obtida à saída desejada da rede. Através deste método, pode-se calcular um erro efetivo para cada unidade oculta e, portanto, derivar uma regra de aprendizado para os parâmetros das unidades das camadas ocultas<sup>[[12]](#ref12)</sup>.
