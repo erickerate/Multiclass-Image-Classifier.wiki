@@ -19,29 +19,29 @@ No estágio 2 da rede, a primeira, segunda e terceira camada possuem, respectiva
 
 Com exceção da primeira camada que realiza a operação de convolução com passo 2 no bloco residual, todas essas camadas são repetidas quatro vezes, totalizando 12 camadas, conforme ilustra a FIGURA 3 a seguir.
 
-FIGURA 2 - ESTÁGIO 2
+FIGURA 3 - ESTÁGIO 2
 
 ![ESTÁGIO 2](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/EST%C3%81GIO%202.png)
 
 No estágio 3 seguinte, a primeira, segunda e terceira camada possuem, respectivamente, 256 filtros com o tamanho 1x1, 256 filtros com o tamanho 3x3 e 1024 filtros com o tamanho 1x1. 
 
-Neste estágio também ocorre da primeira camada realizar a operação de convolução com passo 2 no bloco residual. Com exceção desta, todas essas camadas são repetidas seis vezes, totalizando 18 camadas, conforme ilustra a FIGURA 3 a seguir.
+Neste estágio também ocorre da primeira camada realizar a operação de convolução com passo 2 no bloco residual. Com exceção desta, todas essas camadas são repetidas seis vezes, totalizando 18 camadas, conforme ilustra a FIGURA 4 a seguir.
 
-FIGURA 3 - ESTÁGIO 3
+FIGURA 4 - ESTÁGIO 3
 
 ![ESTÁGIO 3](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/EST%C3%81GIO%203.png)
 
 Em seu último estágio, o estágio 4, assim como nos estágios anteriores, as camadas estão agrupadas em trios. Esta característica está presente em todos os estágios devido à forma como as conexões residuais estão conectadas. A primeira, segunda e terceira camada possuem, respectivamente, 512 filtros com o tamanho 1x1, 512 filtros com o tamanho 3x3 e 2048 filtros com o tamanho 1x1. 
 
-Da mesma forma que no estágio 2 e 3, a primeira camada deste último estágio realiza a operação de convolução com passo 2 no bloco residual. Com exceção desta, todas essas camadas são repetidas três vezes, totalizando 9 camadas, conforme ilustra a FIGURA 4 a seguir.
+Da mesma forma que no estágio 2 e 3, a primeira camada deste último estágio realiza a operação de convolução com passo 2 no bloco residual. Com exceção desta, todas essas camadas são repetidas três vezes, totalizando 9 camadas, conforme ilustra a FIGURA 5 a seguir.
 
-FIGURA 4 - ESTÁGIO 4
+FIGURA 5 - ESTÁGIO 4
 
 ![ESTÁGIO 4](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/EST%C3%81GIO%204.png)
 
-Por fim, o resultado da operação anterior é resumido através do método de sumarização Average Pooling (agrupamento médio), no qual o valor médio do mapa de recursos é passado para a camada final totalmente conectada contendo 1000 neurônios, como ilustra a FIGURA 5 a seguir.
+Por fim, o resultado da operação anterior é resumido através do método de sumarização Average Pooling (agrupamento médio), no qual o valor médio do mapa de recursos é passado para a camada final totalmente conectada contendo 1000 neurônios, como ilustra a FIGURA 6 a seguir.
 
-FIGURA 5 - OPERAÇÃO FINAL DE SUMARIZAÇÃO E CAMADAS TOTALMENTE CONECTADAS
+FIGURA 6 - OPERAÇÃO FINAL DE SUMARIZAÇÃO E CAMADAS TOTALMENTE CONECTADAS
 
 ![OPERAÇÃO FINAL DE SUMARIZAÇÃO E CAMADAS TOTALMENTE CONECTADAS](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/OPERA%C3%87%C3%83O%20FINAL%20DE%20SUMARIZA%C3%87%C3%83O%20E%20CAMADAS%20TOTALMENTE%20CONECTADAS.png)
 
