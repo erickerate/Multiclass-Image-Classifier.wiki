@@ -16,7 +16,7 @@ Dado o entendimento biológico de um neurônio, segue-se para sua construção a
 
 # O neurônio artificial
 
-As primeiras pesquisas para o desenvolvimento de um modelo computacional baseado no comportamento do cérebro humano datam em 1943, quando um psiquiatra e neuroanatomista Warren McCulloch e um matemático Walter Pitts publicaram um trabalho descrevendo sobre o cálculo lógico das redes neurais, unificando os estudos de neurofisiologia e lógica matemática (ANOCHI, 2010). 
+As primeiras pesquisas para o desenvolvimento de um modelo computacional baseado no comportamento do cérebro humano datam em 1943, quando um psiquiatra e neuroanatomista Warren McCulloch e um matemático Walter Pitts publicaram um trabalho descrevendo sobre o cálculo lógico das redes neurais, unificando os estudos de neurofisiologia e lógica matemática<sup>[[5]](#ref5)</sup>. 
 
 Os autores propuseram um modelo artificial matemático baseado nos neurônios biológicos, afirmando que uma rede neural com um número suficiente de neurônios, com conexões sinápticas ajustadas apropriadamente e operando de forma síncrona, realizaria a computação de qualquer função (FALQUETO, 2007).
 
@@ -26,7 +26,7 @@ Conforme ilustra a figura a seguir, o neurônio artificial é uma estrutura lóg
 
 Os dendritos são os sinais de entrada, cujas ligações com o corpo celular, associadamente chamado de neurônio artificial, são realizadas através de canais de comunicação que estão associados à um determinado peso sináptico. Os estímulos captados pelas entradas são processados pelo neurônio artificial e o limiar de ativação do neurônio biológico é substituído pela função de transferência<sup>[[1]](#ref2)</sup>.
 
-De acordo com (FERNEDA, 2006), o entusiasmo pela pesquisa neste campo cresceu durante os anos 50 e 60. Neste período, Frank Rosenblatt afirmou com o seu novo modelo, o Perceptron, que se fossem acrescentadas sinapses ajustáveis ao modelo desenvolvido por McCulloch e Pits, ele poderia ser treinado  para classificar certos tipos de padrões (ANOCHI, 2010).
+De acordo com (FERNEDA, 2006), o entusiasmo pela pesquisa neste campo cresceu durante os anos 50 e 60. Neste período, Frank Rosenblatt afirmou com o seu novo modelo, o Perceptron, que se fossem acrescentadas sinapses ajustáveis ao modelo desenvolvido por McCulloch e Pits, ele poderia ser treinado  para classificar certos tipos de padrões<sup>[[5]](#ref5)</sup>.
 
 Com a definição do neurônio artificial, deu-se início às pesquisas sobre as redes neurais artificias, que são descritas a seguir. 
 
@@ -70,24 +70,26 @@ Durante o processo de treinamento da rede neural, as saídas reais são comparad
 
 
 
-<sup>[[4]](#ref4)</sup>
+<sup>[[5]](#ref5)</sup>
 
 ***
 
 ## Referências
 <div>
-<a name="ref1">[1]</a>: SILVA, J. M. N. Redes Neurais Artificiais: Rede Hopfield e Redes Estocásticas. Niterói. 2003.
+     <a name="ref1">[1]</a>: SILVA, J. M. N. Redes Neurais Artificiais: Rede Hopfield e Redes Estocásticas. Niterói. 2003.
 </div>
 <div>
-<a name="ref2">[2]</a>: FURTADO, M. I. V. Redes Neurais Artificiais: Uma abordagem para sala de aula. [S.l.]. 2019.
+     <a name="ref2">[2]</a>: FURTADO, M. I. V. Redes Neurais Artificiais: Uma abordagem para sala de aula. [S.l.]. 2019.
 </div>
 <div>
-<a name="ref3">[3]</a>: BRAGA, A.; CARVALHO, A.; LUDERMIR, T. Redes Neurais Artificiais: Teoria e Aplicações. Rio de Janeiro: Livros Técnicos e Científicos Editora S.A., 2000.
+     <a name="ref3">[3]</a>: BRAGA, A.; CARVALHO, A.; LUDERMIR, T. Redes Neurais Artificiais: Teoria e Aplicações. Rio de Janeiro: Livros Técnicos e Científicos Editora S.A., 2000.
 </div>
 <div>
-<a name="ref4">[4]</a>: BARRETO, J. M. Introdução às Redes Neurais Artificiais. Florianópolis. 2002.
+     <a name="ref4">[4]</a>: BARRETO, J. M. Introdução às Redes Neurais Artificiais. Florianópolis. 2002.
 </div>
-
+<div>
+     <a name="ref5">[5]</a>: ANOCHI, J. A. Modelos baseados em Redes Neurais para o estudo de padrões climáticos saxonais a partir de dados tratados com a teoria dos conjuntos aproximativos. São José dos Campos. 2010.
+</div>
 
 
 
