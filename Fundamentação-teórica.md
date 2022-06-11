@@ -142,10 +142,18 @@ Com isso, tem-se a possibilidade de calcular o gradiente dos pesos da camada _k_
 </div>
 <br>
 
+O processo de aprendizagem do parâmetro peso da unidade _j_ da camada _k_ da rede ocorre em tendência a reduzir o erro, conforme a Equação 7 a seguir.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?w'_k_j=w_k_j+\Delta w_k_j \ \ \ \ \ \ \ \ (7)" /> 
+</div>
+<br>
 
-
-
+Onde:
+* <img src="https://latex.codecogs.com/gif.latex?w'_k_j" /> é o novo valor do peso da unidade _j_ da camada _k_;
+* <img src="https://latex.codecogs.com/gif.latex?w_k_j" /> é o valor do peso atual da unidade _j_ da camada _k_;
+* <img src="https://latex.codecogs.com/gif.latex?\Delta w_k_j" /> é o gradiente da unidade _j_ da camada _k_.
 
 
 
@@ -199,8 +207,6 @@ Com isso, tem-se a possibilidade de calcular o gradiente dos pesos da camada _k_
 <div>
      <a name="ref12">[12]</a>: RICHARD O. DUDA, P. E. H. D. G. S. Patter Classification. 2ª. ed. [S.l.]: Wiley, 2001.
 </div>
-
-
 
 
 
