@@ -18,7 +18,7 @@ Dado o entendimento biológico de um neurônio, segue-se para sua construção a
 
 As primeiras pesquisas para o desenvolvimento de um modelo computacional baseado no comportamento do cérebro humano datam em 1943, quando um psiquiatra e neuroanatomista Warren McCulloch e um matemático Walter Pitts publicaram um trabalho descrevendo sobre o cálculo lógico das redes neurais, unificando os estudos de neurofisiologia e lógica matemática<sup>[[5]](#ref5)</sup>. 
 
-Os autores propuseram um modelo artificial matemático baseado nos neurônios biológicos, afirmando que uma rede neural com um número suficiente de neurônios, com conexões sinápticas ajustadas apropriadamente e operando de forma síncrona, realizaria a computação de qualquer função (FALQUETO, 2007).
+Os autores propuseram um modelo artificial matemático baseado nos neurônios biológicos, afirmando que uma rede neural com um número suficiente de neurônios, com conexões sinápticas ajustadas apropriadamente e operando de forma síncrona, realizaria a computação de qualquer função<sup>[[6]](#ref6)</sup>.
 
 Conforme ilustra a figura a seguir, o neurônio artificial é uma estrutura lógico-matemática que procura simular a forma, o comportamento e as funções de um neurônio biológico, conforme descrito na sessão anterior. A grosso modo, pode-se associar os dendritos aos sinais entrada, o corpo celular ao neurônio junto a sua função de ativação e o axônio à saída.
 
@@ -26,7 +26,7 @@ Conforme ilustra a figura a seguir, o neurônio artificial é uma estrutura lóg
 
 Os dendritos são os sinais de entrada, cujas ligações com o corpo celular, associadamente chamado de neurônio artificial, são realizadas através de canais de comunicação que estão associados à um determinado peso sináptico. Os estímulos captados pelas entradas são processados pelo neurônio artificial e o limiar de ativação do neurônio biológico é substituído pela função de transferência<sup>[[1]](#ref2)</sup>.
 
-De acordo com (FERNEDA, 2006), o entusiasmo pela pesquisa neste campo cresceu durante os anos 50 e 60. Neste período, Frank Rosenblatt afirmou com o seu novo modelo, o Perceptron, que se fossem acrescentadas sinapses ajustáveis ao modelo desenvolvido por McCulloch e Pits, ele poderia ser treinado  para classificar certos tipos de padrões<sup>[[5]](#ref5)</sup>.
+De acordo com <sup>[[7]](#ref7)</sup>, o entusiasmo pela pesquisa neste campo cresceu durante os anos 50 e 60. Neste período, Frank Rosenblatt afirmou com o seu novo modelo, o Perceptron, que se fossem acrescentadas sinapses ajustáveis ao modelo desenvolvido por McCulloch e Pits, ele poderia ser treinado  para classificar certos tipos de padrões<sup>[[5]](#ref5)</sup>.
 
 Com a definição do neurônio artificial, deu-se início às pesquisas sobre as redes neurais artificias, que são descritas a seguir. 
 
@@ -42,35 +42,35 @@ As redes neurais possuem dois modos de operação, conhecidos como Feedforward e
 
 O modo Feedforward consiste em apresentar um padrão para as unidades de entrada e propagar estes sinais pela rede, produzindo as saídas das unidades ocultas. Já o modo Propagation consiste em apresentar um padrão de entrada para as unidades de entrada, assim como um padrão de saída desejado para a camada de saída, e por fim alterar os parâmetros da rede para tornar a saída real mais próxima à de destino.
 
-Para (GUALDA, 2008), o principal objetivo almejado com a estrutura de funcionamento de uma Rede Neural Artificial e com algoritmos de aprendizagem é a capacidade de generalização, ou seja, produzir saídas adequadas para entradas inexistentes durante o processo de aprendizagem. 
+Para <sup>[[8]](#ref8)</sup>, o principal objetivo almejado com a estrutura de funcionamento de uma Rede Neural Artificial e com algoritmos de aprendizagem é a capacidade de generalização, ou seja, produzir saídas adequadas para entradas inexistentes durante o processo de aprendizagem. 
 
-De acordo com (MINUSSI, 2008), denomina-se algoritmo de aprendizagem um conjunto de regras bem definidas para a solução de um problema específico. Isto é feito através de um processo iterativo de ajustes aplicados aos pesos das conexões sinápticas entre os neurônios que correspondem ao aprendizado. 
+De acordo com <sup>[[9]](#ref9)</sup>, denomina-se algoritmo de aprendizagem um conjunto de regras bem definidas para a solução de um problema específico. Isto é feito através de um processo iterativo de ajustes aplicados aos pesos das conexões sinápticas entre os neurônios que correspondem ao aprendizado. 
 
-Neste contexto, existem diversos tipos de algoritmos específicos para determinadas topologias de RNA’s, sendo os algoritmos de aprendizagem supervisionada e não supervisionada as abordagens mais comuns utilizadas. Para (OLIVEIRA, 2020), os algoritmos de aprendizagem não supervisionada recebem apenas os atributos de entrada e têm por objetivo construir um modelo que estabelece padrões em comum entre os atributos disponibilizados, classificando-os em grupos de características similares. Já os algoritmos de aprendizagem supervisionada recebem um conjunto de atributos com valores de entrada e saídas. Esse tipo de aprendizado tem como característica induzir o resultado do processamento.
+Neste contexto, existem diversos tipos de algoritmos específicos para determinadas topologias de RNA’s, sendo os algoritmos de aprendizagem supervisionada e não supervisionada as abordagens mais comuns utilizadas. Para <sup>[[10]](#ref10)</sup>, os algoritmos de aprendizagem não supervisionada recebem apenas os atributos de entrada e têm por objetivo construir um modelo que estabelece padrões em comum entre os atributos disponibilizados, classificando-os em grupos de características similares. Já os algoritmos de aprendizagem supervisionada recebem um conjunto de atributos com valores de entrada e saídas. Esse tipo de aprendizado tem como característica induzir o resultado do processamento.
 
-Com isso, torna-se possível para as RNA’s resolver problemas complexos, em especial problemas relacionados à classificação, predição, reconhecimento de padrões e controle. A razão desse feito se dá ao fato de que uma Rede Neural Artificial, composta por uma ou mais camadas ocultas com um número adequado de neurônios e seus pesos sinápticos devidamente ajustados, possa aproximar praticamente qualquer função não linear contínua com restrições práticas  em um dado intervalo (HAYKIN, 2000).
+Com isso, torna-se possível para as RNA’s resolver problemas complexos, em especial problemas relacionados à classificação, predição, reconhecimento de padrões e controle. A razão desse feito se dá ao fato de que uma Rede Neural Artificial, composta por uma ou mais camadas ocultas com um número adequado de neurônios e seus pesos sinápticos devidamente ajustados, possa aproximar praticamente qualquer função não linear contínua com restrições práticas  em um dado intervalo <sup>[[11]](#ref11)</sup>.
 
-De acordo com (RICHARD O. DUDA, 2001), a classe de soluções que podem ser obtidas de redes neurais com duas camadas não é suficiente em aplicações exigentes, pois há muitos problemas para os quais estes discriminantes lineares são insuficientes para induzir ao erro mínimo. Alternativamente, dado um número adequado de camadas ocultas com suas respectivas unidades, pode-se implementar limites de decisão arbitrários, conforme ilustra a figura a seguir.
+De acordo com <sup>[[12]](#ref12)</sup>, a classe de soluções que podem ser obtidas de redes neurais com duas camadas não é suficiente em aplicações exigentes, pois há muitos problemas para os quais estes discriminantes lineares são insuficientes para induzir ao erro mínimo. Alternativamente, dado um número adequado de camadas ocultas com suas respectivas unidades, pode-se implementar limites de decisão arbitrários, conforme ilustra a figura a seguir.
 
 ![Discriminantes](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Discriminantes.png)
 
 Yadda yadda<a href="#note1" id="note1ref"><sup>1</sup></a>
 
-A dificuldade em aproximar qualquer função não linear consiste em encontrar os parâmetros corretos desta função. Um dos métodos mais populares para estimar os parâmetros das redes neurais multicamadas de forma supervisionada é baseado em gradiente descendente em erro – o algoritmo de retropropagação. Este método consiste em designar como os parâmetros das camadas ocultas devem ser aprendidos de forma a aproximar a saída obtida à saída desejada da rede. Através deste método, pode-se calcular um erro efetivo para cada unidade oculta e, portanto, derivar uma regra de aprendizado para os parâmetros das unidades das camadas ocultas (Richard O. Duda, 2001).
+A dificuldade em aproximar qualquer função não linear consiste em encontrar os parâmetros corretos desta função. Um dos métodos mais populares para estimar os parâmetros das redes neurais multicamadas de forma supervisionada é baseado em gradiente descendente em erro – o algoritmo de retropropagação. Este método consiste em designar como os parâmetros das camadas ocultas devem ser aprendidos de forma a aproximar a saída obtida à saída desejada da rede. Através deste método, pode-se calcular um erro efetivo para cada unidade oculta e, portanto, derivar uma regra de aprendizado para os parâmetros das unidades das camadas ocultas<sup>[[12]](#ref12)</sup>.
 
 A figura a seguir ilustra uma rede neural artificial de três camadas com d entradas representando o espaço de características, com nh unidades ocultas responsáveis por trazer a não linearidade à rede, e zc unidades de saída representando as classificações.
 
 ![Rede neural artificial de três camadas](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Rede%20neural%20artificial%20de%20tr%C3%AAs%20camadas.png)
 
-Conforme ilustra a FIGURA 7, durante o modo Feedforward, um padrão de entrada é apresentado à camada de entrada. Cada unidade de entrada emite seu componente xi correspondente. Cada uma das nh unidades ocultas computam a sua ativação líquida netj como sendo o produto interno dos componentes xi das entradas com seus respectivos pesos wji. As unidades ocultas emitem seus componentes yj correspondentes, como sendo a aplicação da função de transferência não linear sob a sua ativação líquida.
+Conforme ilustra a FIGURA 7, durante o modo Feedforward, um padrão de entrada é apresentado à camada de entrada. Cada unidade de entrada emite seu componente xi correspondente. Cada uma das nh unidades ocultas computam a sua ativação líquida netj como sendo o produto interno dos componentes xi das entradas com seus respectivos pesos wji. As unidades ocultas emitem seus componentes yj correspondentes, como sendo a aplicação da função de transferência não linear sob a sua ativação líquida<sup>[[12]](#ref12)</sup>.
 
 Da mesma forma, cada uma das unidades de saída zc computam netk como sendo o produto interno dos componentes yj com seus respectivos pesos wkj. Os componentes zk desta camada são obtidos através da aplicação de funções discriminantes para a classificação.
 
-Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante.
+Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante<sup>[[12]](#ref12)</sup>.
 
 
 
-<sup>[[5]](#ref5)</sup>
+<sup>[[12]](#ref12)</sup>
 
 ***
 
@@ -90,13 +90,27 @@ Durante o processo de treinamento da rede neural, as saídas reais são comparad
 <div>
      <a name="ref5">[5]</a>: ANOCHI, J. A. Modelos baseados em Redes Neurais para o estudo de padrões climáticos saxonais a partir de dados tratados com a teoria dos conjuntos aproximativos. São José dos Campos. 2010.
 </div>
-
-
-
-
-
-
-
+<div>
+     <a name="ref6">[6]</a>: FALQUETO, D. Rede Neural artificial para reconhecimento de tabela de horários de arme/desarme no sistema sigma. São José. 2007.
+</div>
+<div>
+     <a name="ref7">[7]</a>: FERNEDA, E. Redes Neurais e sua aplicação em sistemas de recuperação de informação. Ribeirão Preto. 2006.
+</div>
+<div>
+     <a name="ref8">[8]</a>: GUALDA, I. P. Aplicação de Redes Neurais Artificiais na Ciência e Tecnologia de alimentos: Estudo de casos. Londrina. 2008.
+</div>
+<div>
+     <a name="ref9">[9]</a>: MINUSSI, C. R. Redes Neurais: Introdução e principais conceitos. Ilha Solteira. 2008.
+</div>
+<div>
+     <a name="ref10">[10]</a>: OLIVEIRA, L. G. D. S. Utilização de Rede Neural para predição de proteínas de bactérias secretadas por vias não clássicas. Universidade Federal de Uberlândia. Uberlândia, p. 84. 2020.
+</div>
+<div>
+     <a name="ref11">[11]</a>: HAYKIN, S. Redes Neurais: Princípios e prática. São Paulo: Bookman, 2000.
+</div>
+<div>
+     <a name="ref12">[12]</a>: RICHARD O. DUDA, P. E. H. D. G. S. Patter Classification. 2ª. ed. [S.l.]: Wiley, 2001.
+</div>
 
 
 
