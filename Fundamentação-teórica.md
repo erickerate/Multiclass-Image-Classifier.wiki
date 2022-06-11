@@ -4,13 +4,11 @@ O cérebro humano é um sistema cognitivo composto de neurônios interconectados
 
 Sua estrutura morfológica é formada por um corpo celular contendo um núcleo, que é o centro metabólico do neurônio<sup>[[2]](#ref2)</sup>. A comunicação com outros neurônios se dá através de ramificações conhecidas como dendritos, responsáveis por receber as informações, ou impulsos nervosos, e conduzi-las até o corpo celular. Aqui, a informação é processada e novos impulsos são gerados.
 
-Existe também uma ramificação prolongada única chamada axônio, responsável por transmitir os impulsos do corpo celular para suas extremidades. As extremidades do axônio são conectadas com dendritos de outros neurônios pelos pontos de contato chamados de sinapses, conforme ilustra a FIGURA 1 a seguir.
+Existe também uma ramificação prolongada única chamada axônio, responsável por transmitir os impulsos do corpo celular para suas extremidades. As extremidades do axônio são conectadas com dendritos de outros neurônios pelos pontos de contato chamados de sinapses, conforme ilustra a FIGURA 1<sup>[[9]](#ref9)</sup> a seguir.
 
 FIGURA 1 - ESTRUTURA DE UM NEURÔNIO
 
 ![Estrutura de um neurônio biológico](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Estrutura%20de%20um%20neur%C3%B4nio%20biol%C3%B3gico.png)
-
-FONTE: <sup>[[9]](#ref9)</sup>.
 
 É por meio das sinapses que os neurônios se unem funcionalmente, formando redes neurais. As sinapses funcionam como válvulas e são capazes de controlar a transmissão de impulsos - isto é, o fluxo da informação - entre os neurônios na rede neural<sup>[[3]](#ref3)</sup>. Quando estes impulsos se propagam pelo axônio e chegam até as conexões sinápticas, provocam modificações nas membranas dessas terminações liberando moléculas de vários tipos com o nome genérico de neurotransmissores, que são transmitidos ao longo do terminal do axônio até o dendrito de um outro neurônio. Tais moléculas de neurotransmissores ao se unirem ao dendrito, provocam modificações em sua membrana, resultando em um potencial de ação ou dificultando seu aparecimento.
 
@@ -24,13 +22,11 @@ As primeiras pesquisas para o desenvolvimento de um modelo computacional baseado
 
 Os autores propuseram um modelo artificial matemático baseado nos neurônios biológicos, afirmando que uma rede neural com um número suficiente de neurônios, com conexões sinápticas ajustadas apropriadamente e operando de forma síncrona, realizaria a computação de qualquer função<sup>[[6]](#ref6)</sup>.
 
-Conforme ilustra a FIGURA 2 a seguir, o neurônio artificial é uma estrutura lógico-matemática que procura simular a forma, o comportamento e as funções de um neurônio biológico, conforme descrito na sessão anterior. A grosso modo, pode-se associar os dendritos aos sinais entrada, o corpo celular ao neurônio junto a sua função de ativação e o axônio à saída.
+Conforme ilustra a FIGURA 2<sup>[[2]](#ref2)</sup> a seguir, o neurônio artificial é uma estrutura lógico-matemática que procura simular a forma, o comportamento e as funções de um neurônio biológico, conforme descrito na sessão anterior. A grosso modo, pode-se associar os dendritos aos sinais entrada, o corpo celular ao neurônio junto a sua função de ativação e o axônio à saída.
 
 FIGURA 2 - MODELO DO NEURÔNIO ARTIFICIAL PROPOSTO POR MCCULLOCH E PITTS 
 
 ![Modelo de neurônio artificial](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Modelo%20de%20neur%C3%B4nio%20artificial.png)
-
-FONTE: <sup>[[2]](#ref2)</sup>.
 
 Os dendritos são os sinais de entrada, cujas ligações com o corpo celular, associadamente chamado de neurônio artificial, são realizadas através de canais de comunicação que estão associados à um determinado peso sináptico. Os estímulos captados pelas entradas são processados pelo neurônio artificial e o limiar de ativação do neurônio biológico é substituído pela função de transferência<sup>[[1]](#ref2)</sup>.
 
@@ -40,13 +36,11 @@ Com a definição do neurônio artificial, deu-se início às pesquisas sobre as
 
 # Redes Neurais Artificiais
 
-As Redes Neurais Artificiais (RNA) são sistemas paralelos distribuídos, compostos por neurônios dispostos em uma topologia com várias camadas, que podem ser classificadas em: camadas de entrada, onde os padrões do exterior são expostos à rede; camada oculta, onde é feito o processamento; e a camada de saída, onde o resultado do processamento é apresentado. As diferentes possibilidades de conexões entre as camadas de neurônios podem gerar diversas topologias ou arquiteturas distintas<sup>[[1]](#ref2)</sup>. A FIGURA 3 a seguir representa um destes tipos de topologias, na qual a Rede Neural Artificial possui apenas uma cada oculta.
+As Redes Neurais Artificiais (RNA) são sistemas paralelos distribuídos, compostos por neurônios dispostos em uma topologia com várias camadas, que podem ser classificadas em: camadas de entrada, onde os padrões do exterior são expostos à rede; camada oculta, onde é feito o processamento; e a camada de saída, onde o resultado do processamento é apresentado. As diferentes possibilidades de conexões entre as camadas de neurônios podem gerar diversas topologias ou arquiteturas distintas<sup>[[1]](#ref2)</sup>. A FIGURA 3<sup>[[2]](#ref2)</sup> a seguir representa um destes tipos de topologias, na qual a Rede Neural Artificial possui apenas uma cada oculta.
 
 FIGURA 3 - REDE NEURAL ARTIFICIAL COM UMA CAMADA OCULTA
 
 ![Rede neural artificial com uma camada oculta](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Rede%20neural%20artificial%20com%20uma%20cama%20oculta.png)
-
-FONTE: <sup>[[2]](#ref2)</sup>.
 
 As redes neurais possuem dois modos de operação, conhecidos como Feedforward e Propagation, conforme ilustra a FIGURA 4 a seguir
 
@@ -66,25 +60,21 @@ Neste contexto, existem diversos tipos de algoritmos específicos para determina
 
 Com isso, torna-se possível para as RNA’s resolver problemas complexos, em especial problemas relacionados à classificação, predição, reconhecimento de padrões e controle. A razão desse feito se dá ao fato de que uma Rede Neural Artificial, composta por uma ou mais camadas ocultas com um número adequado de neurônios e seus pesos sinápticos devidamente ajustados, possa aproximar praticamente qualquer função não linear contínua com restrições práticas  em um dado intervalo <sup>[[11]](#ref11)</sup>.
 
-De acordo com <sup>[[12]](#ref12)</sup>, a classe de soluções que podem ser obtidas de redes neurais com duas camadas não é suficiente em aplicações exigentes, pois há muitos problemas para os quais estes discriminantes lineares são insuficientes para induzir ao erro mínimo. Alternativamente, dado um número adequado de camadas ocultas com suas respectivas unidades, pode-se implementar limites de decisão arbitrários, conforme ilustra a FIGURA 5 a seguir.
+De acordo com <sup>[[12]](#ref12)</sup>, a classe de soluções que podem ser obtidas de redes neurais com duas camadas não é suficiente em aplicações exigentes, pois há muitos problemas para os quais estes discriminantes lineares são insuficientes para induzir ao erro mínimo. Alternativamente, dado um número adequado de camadas ocultas com suas respectivas unidades, pode-se implementar limites de decisão arbitrários, conforme ilustra a FIGURA 5<sup>[[12]](#ref12)</sup> a seguir.
 
 FIGURA 5 - DISCRIMINANTES
 
 ![Discriminantes](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Discriminantes.png)
 
-FONTE: <sup>[[12]](#ref12)</sup>.
-
 A dificuldade em aproximar qualquer função não linear consiste em encontrar os parâmetros corretos desta função. Um dos métodos mais populares para estimar os parâmetros das redes neurais multicamadas de forma supervisionada é baseado em gradiente descendente em erro – o algoritmo de retropropagação. Este método consiste em designar como os parâmetros das camadas ocultas devem ser aprendidos de forma a aproximar a saída obtida à saída desejada da rede. Através deste método, pode-se calcular um erro efetivo para cada unidade oculta e, portanto, derivar uma regra de aprendizado para os parâmetros das unidades das camadas ocultas<sup>[[12]](#ref12)</sup>.
 
-A FIGURA 6 a seguir ilustra uma rede neural artificial de três camadas com d entradas representando o espaço de características, com nh unidades ocultas responsáveis por trazer a não linearidade à rede, e zc unidades de saída representando as classificações.
+A FIGURA 6<sup>[[12]](#ref12)</sup> a seguir ilustra uma rede neural artificial de três camadas com d entradas representando o espaço de características, com nh unidades ocultas responsáveis por trazer a não linearidade à rede, e zc unidades de saída representando as classificações.
 
 FIGURA 6: Rede neural artificial de três camadas
 
 ![Rede neural artificial de três camadas](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Rede%20neural%20artificial%20de%20tr%C3%AAs%20camadas.png)
 
-FONTE: <sup>[[12]](#ref12)</sup>.
-
-Conforme ilustra a FIGURA 7, durante o modo Feedforward, um padrão de entrada é apresentado à camada de entrada. Cada unidade de entrada emite seu componente xi correspondente. Cada uma das nh unidades ocultas computam a sua ativação líquida netj como sendo o produto interno dos componentes xi das entradas com seus respectivos pesos wji. As unidades ocultas emitem seus componentes yj correspondentes, como sendo a aplicação da função de transferência não linear sob a sua ativação líquida<sup>[[12]](#ref12)</sup>.
+Conforme ilustra a FIGURA 6, durante o modo Feedforward, um padrão de entrada é apresentado à camada de entrada. Cada unidade de entrada emite seu componente xi correspondente. Cada uma das nh unidades ocultas computam a sua ativação líquida netj como sendo o produto interno dos componentes xi das entradas com seus respectivos pesos wji. As unidades ocultas emitem seus componentes yj correspondentes, como sendo a aplicação da função de transferência não linear sob a sua ativação líquida<sup>[[12]](#ref12)</sup>.
 
 Da mesma forma, cada uma das unidades de saída zc computam netk como sendo o produto interno dos componentes yj com seus respectivos pesos wkj. Os componentes zk desta camada são obtidos através da aplicação de funções discriminantes para a classificação.
 
