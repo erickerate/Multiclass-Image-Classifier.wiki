@@ -75,10 +75,12 @@ Durante o processo de treinamento da rede neural, as saídas reais são comparad
 ***
 
 ## Referências
+<div>opa</div>
+<div>opa</div>
+
 <a name="ref1">[1]</a>: SILVA, J. M. N. Redes Neurais Artificiais: Rede Hopfield e Redes Estocásticas. Niterói. 2003.
 <a name="ref2">[2]</a>: FURTADO, M. I. V. Redes Neurais Artificiais: Uma abordagem para sala de aula. [S.l.]. 2019.
 
-<a id="note1" href="#note1ref"><sup>1</sup></a>Here is the footnote text.
 
 
 
