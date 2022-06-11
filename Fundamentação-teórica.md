@@ -201,7 +201,7 @@ As Equações 6 e 14 descrevem o funcionamento do algoritmo de retropropagação
 
 Tendo conceituado a arquitetura de uma RNA, junto à um dos métodos existentes utilizado para o treinamento supervisionado, segue-se apresentando as técnicas de aprendizado de máquina em arquiteturas com múltiplas camadas de processamento.
 
-## Aprendizado profundo
+# Aprendizado profundo
 
 De acordo com <sup>[[13]](#ref13)</sup>, o aprendizado profundo, do inglês Deep Learning, refere-se a um conjunto de técnicas e arquiteturas de aprendizado de máquina, com a diferenciação  de utilizar múltiplas camadas de processamento de informações não lineares. Cada camada contém unidades que transformam os dados de entrada em informações que a próxima camada pode usar para executar uma determinada tarefa preditiva.
 
@@ -209,7 +209,7 @@ Para <sup>[[14]](#ref14)</sup>, o uso das técnicas de aprendizado profundo perm
 
 Segundo <sup>[[15]](#ref15)</sup>, existem diversas arquiteturas de redes neurais profundas popularmente utilizadas. São elas descritas a seguir.
 
-## Redes neurais convolucionais
+# Redes neurais convolucionais
 
 Em uma Rede Neural Convolucional (CNN), o termo convolução denota a função matemática de convolução que é um tipo especial de operação linear em que duas funções são multiplicadas para produzir uma terceira função. Esta, por sua vez, expressa como a forma de uma função é modificada pela outra. 
 Existem três tipos de camadas que compõe a CNN, conhecidas como camadas convolucionais, camadas de pooling e camadas totalmente conectadas, como ilustra a FIGURA 8<sup>[[15]](#ref15)</sup> a seguir.
@@ -226,7 +226,7 @@ Por fim, as camadas totalmente conectadas recebem as saídas das camadas anterio
 
 Após a conceituação das características de uma CNN, deu-se início a abordagem das redes neurais residuais.
 
-## Redes Residuais
+# Redes Residuais
 
 De acordo com <sup>[[16]](#ref16)</sup>, a intuição por trás da utilização de uma rede neural profunda é que as múltiplas camadas ocultas proporcionam uma vantagem conveniente em aprender a resolver problemas complexos de reconhecimento de padrões. No entanto, à medida que múltiplas camadas ocultas são adicionadas às redes neurais, o seu desempenho pode saturar e eventualmente degradar.
 
@@ -244,7 +244,7 @@ A FIGURA 9 exibe os tipos de conexões residuais. O esquema esquerdo retrata o f
 
 Concluída a revisão teórica das redes neurais artificiais, segue-se para a teoria estatística utilizada neste trabalho.
 
-## Capabilidade de processo
+# Capabilidade de processo
 
 De acordo com <sup>[[20]](#ref20)</sup>, a análise da Capabilidade de Processo é um procedimento para avaliar a condição de um processo em atender às especificações de determinada característica. Afirma ainda que esta análise visa determinar o comportamento do processo, de modo que as tolerâncias de cada projeto possam ser satisfeitas com os recursos disponíveis, ou então, na especificação de características de novos equipamentos produtivos ou na comparação de processos com diferentes equipamentos.
 
