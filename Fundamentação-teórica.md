@@ -7,7 +7,6 @@ Sua estrutura morfológica é formada por um corpo celular contendo um núcleo, 
 Existe também uma ramificação prolongada única chamada axônio, responsável por transmitir os impulsos do corpo celular para suas extremidades. As extremidades do axônio são conectadas com dendritos de outros neurônios pelos pontos de contato chamados de sinapses, conforme ilustra a FIGURA 1<sup>[[9]](#ref9)</sup> a seguir.
 
 FIGURA 1 - ESTRUTURA DE UM NEURÔNIO
-
 ![Estrutura de um neurônio biológico](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Estrutura%20de%20um%20neur%C3%B4nio%20biol%C3%B3gico.png)
 
 É por meio das sinapses que os neurônios se unem funcionalmente, formando redes neurais. As sinapses funcionam como válvulas e são capazes de controlar a transmissão de impulsos - isto é, o fluxo da informação - entre os neurônios na rede neural<sup>[[3]](#ref3)</sup>. Quando estes impulsos se propagam pelo axônio e chegam até as conexões sinápticas, provocam modificações nas membranas dessas terminações liberando moléculas de vários tipos com o nome genérico de neurotransmissores, que são transmitidos ao longo do terminal do axônio até o dendrito de um outro neurônio. Tais moléculas de neurotransmissores ao se unirem ao dendrito, provocam modificações em sua membrana, resultando em um potencial de ação ou dificultando seu aparecimento.
