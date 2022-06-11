@@ -1,6 +1,6 @@
 # Inspiração biológica
 
-O cérebro humano é um sistema cognitivo composto de neurônios interconectados por uma rede de sinapses e que cooperam entre si para processar informações de maneira distribuída (SILVA, 2003). Um neurônio ou célula nervosa se diferencia das outras células por ser capaz de responder à estímulos do meio em que se encontram, através de modificações da diferença de potencial elétrico existente entre a superfície interna e externa da membrana celular (FURTADO, 2019).
+O cérebro humano é um sistema cognitivo composto de neurônios interconectados por uma rede de sinapses e que cooperam entre si para processar informações de maneira distribuída<sup>[[1]](#ref1)</sup>. Um neurônio ou célula nervosa se diferencia das outras células por ser capaz de responder à estímulos do meio em que se encontram, através de modificações da diferença de potencial elétrico existente entre a superfície interna e externa da membrana celular (FURTADO, 2019).
 
 Sua estrutura morfológica é formada por um corpo celular contendo um núcleo, que é o centro metabólico do neurônio (FURTADO, 2019). A comunicação com outros neurônios se dá através de ramificações conhecidas como dendritos, responsáveis por receber as informações, ou impulsos nervosos, e conduzi-las até o corpo celular. Aqui, a informação é processada e novos impulsos são gerados.
 
@@ -64,12 +64,14 @@ Conforme ilustra a FIGURA 7, durante o modo Feedforward, um padrão de entrada �
 
 Da mesma forma, cada uma das unidades de saída zc computam netk como sendo o produto interno dos componentes yj com seus respectivos pesos wkj. Os componentes zk desta camada são obtidos através da aplicação de funções discriminantes para a classificação.
 
-Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante<sup>[[1]](#myfootnote1)</sup>.
+Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante.
 
+
+<sup>[[1]](#ref1)</sup>
 
 ***
 
-<a name="myfootnote1">[1]</a>: Referência 1
+<a name="ref1">[1]</a>: SILVA, J. M. N. Redes Neurais Artificiais: Rede Hopfield e Redes Estocásticas. Niterói. 2003.
 
 
 
