@@ -1,8 +1,8 @@
 # Inspiração biológica
 
-O cérebro humano é um sistema cognitivo composto de neurônios interconectados por uma rede de sinapses e que cooperam entre si para processar informações de maneira distribuída<sup>[[1]](#ref1)</sup>. Um neurônio ou célula nervosa se diferencia das outras células por ser capaz de responder à estímulos do meio em que se encontram, através de modificações da diferença de potencial elétrico existente entre a superfície interna e externa da membrana celular (FURTADO, 2019).
+O cérebro humano é um sistema cognitivo composto de neurônios interconectados por uma rede de sinapses e que cooperam entre si para processar informações de maneira distribuída<sup>[[1]](#ref1)</sup>. Um neurônio ou célula nervosa se diferencia das outras células por ser capaz de responder à estímulos do meio em que se encontram, através de modificações da diferença de potencial elétrico existente entre a superfície interna e externa da membrana celular<sup>[[1]](#ref2)</sup>.
 
-Sua estrutura morfológica é formada por um corpo celular contendo um núcleo, que é o centro metabólico do neurônio (FURTADO, 2019). A comunicação com outros neurônios se dá através de ramificações conhecidas como dendritos, responsáveis por receber as informações, ou impulsos nervosos, e conduzi-las até o corpo celular. Aqui, a informação é processada e novos impulsos são gerados.
+Sua estrutura morfológica é formada por um corpo celular contendo um núcleo, que é o centro metabólico do neurônio<sup>[[1]](#ref2)</sup>. A comunicação com outros neurônios se dá através de ramificações conhecidas como dendritos, responsáveis por receber as informações, ou impulsos nervosos, e conduzi-las até o corpo celular. Aqui, a informação é processada e novos impulsos são gerados.
 
 Existe também uma ramificação prolongada única chamada axônio, responsável por transmitir os impulsos do corpo celular para suas extremidades. As extremidades do axônio são conectadas com dendritos de outros neurônios pelos pontos de contato chamados de sinapses, conforme ilustra a figura a seguir.
 
@@ -24,7 +24,7 @@ Conforme ilustra a figura a seguir, o neurônio artificial é uma estrutura lóg
 
 ![Modelo de neurônio artificial](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Modelo%20de%20neur%C3%B4nio%20artificial.png)
 
-Os dendritos são os sinais de entrada, cujas ligações com o corpo celular, associadamente chamado de neurônio artificial, são realizadas através de canais de comunicação que estão associados à um determinado peso sináptico. Os estímulos captados pelas entradas são processados pelo neurônio artificial e o limiar de ativação do neurônio biológico é substituído pela função de transferência (FURTADO, 2019).
+Os dendritos são os sinais de entrada, cujas ligações com o corpo celular, associadamente chamado de neurônio artificial, são realizadas através de canais de comunicação que estão associados à um determinado peso sináptico. Os estímulos captados pelas entradas são processados pelo neurônio artificial e o limiar de ativação do neurônio biológico é substituído pela função de transferência<sup>[[1]](#ref2)</sup>.
 
 De acordo com (FERNEDA, 2006), o entusiasmo pela pesquisa neste campo cresceu durante os anos 50 e 60. Neste período, Frank Rosenblatt afirmou com o seu novo modelo, o Perceptron, que se fossem acrescentadas sinapses ajustáveis ao modelo desenvolvido por McCulloch e Pits, ele poderia ser treinado  para classificar certos tipos de padrões (ANOCHI, 2010).
 
@@ -32,7 +32,7 @@ Com a definição do neurônio artificial, deu-se início às pesquisas sobre as
 
 # Redes Neurais Artificiais
 
-As Redes Neurais Artificiais (RNA) são sistemas paralelos distribuídos, compostos por neurônios dispostos em uma topologia com várias camadas, que podem ser classificadas em: camadas de entrada, onde os padrões do exterior são expostos à rede; camada oculta, onde é feito o processamento; e a camada de saída, onde o resultado do processamento é apresentado. As diferentes possibilidades de conexões entre as camadas de neurônios podem gerar diversas topologias ou arquiteturas distintas (FURTADO, 2019). A figura a seguir representa um destes tipos de topologias, na qual a Rede Neural Artificial possui apenas uma cada oculta.
+As Redes Neurais Artificiais (RNA) são sistemas paralelos distribuídos, compostos por neurônios dispostos em uma topologia com várias camadas, que podem ser classificadas em: camadas de entrada, onde os padrões do exterior são expostos à rede; camada oculta, onde é feito o processamento; e a camada de saída, onde o resultado do processamento é apresentado. As diferentes possibilidades de conexões entre as camadas de neurônios podem gerar diversas topologias ou arquiteturas distintas<sup>[[1]](#ref2)</sup>. A figura a seguir representa um destes tipos de topologias, na qual a Rede Neural Artificial possui apenas uma cada oculta.
 
 ![Rede neural artificial com uma camada oculta](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Rede%20neural%20artificial%20com%20uma%20cama%20oculta.png)
 
@@ -73,6 +73,9 @@ Durante o processo de treinamento da rede neural, as saídas reais são comparad
 
 ## Referências
 <a name="ref1">[1]</a>: SILVA, J. M. N. Redes Neurais Artificiais: Rede Hopfield e Redes Estocásticas. Niterói. 2003.
+<a name="ref2">[2]</a>: FURTADO, M. I. V. Redes Neurais Artificiais: Uma abordagem para sala de aula. [S.l.]. 2019.
+
+
 
 
 
