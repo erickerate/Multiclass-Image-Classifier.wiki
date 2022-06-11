@@ -1,16 +1,16 @@
 # Inspiração biológica
 
-O cérebro humano é um sistema cognitivo composto de neurônios interconectados por uma rede de sinapses e que cooperam entre si para processar informações de maneira distribuída<sup>[[1]](#ref1)</sup>. Um neurônio ou célula nervosa se diferencia das outras células por ser capaz de responder à estímulos do meio em que se encontram, através de modificações da diferença de potencial elétrico existente entre a superfície interna e externa da membrana celular<sup>[[1]](#ref2)</sup>.
+O cérebro humano é um sistema cognitivo composto de neurônios interconectados por uma rede de sinapses e que cooperam entre si para processar informações de maneira distribuída<sup>[[1]](#ref1)</sup>. Um neurônio ou célula nervosa se diferencia das outras células por ser capaz de responder à estímulos do meio em que se encontram, através de modificações da diferença de potencial elétrico existente entre a superfície interna e externa da membrana celular<sup>[[2]](#ref2)</sup>.
 
-Sua estrutura morfológica é formada por um corpo celular contendo um núcleo, que é o centro metabólico do neurônio<sup>[[1]](#ref2)</sup>. A comunicação com outros neurônios se dá através de ramificações conhecidas como dendritos, responsáveis por receber as informações, ou impulsos nervosos, e conduzi-las até o corpo celular. Aqui, a informação é processada e novos impulsos são gerados.
+Sua estrutura morfológica é formada por um corpo celular contendo um núcleo, que é o centro metabólico do neurônio<sup>[[2]](#ref2)</sup>. A comunicação com outros neurônios se dá através de ramificações conhecidas como dendritos, responsáveis por receber as informações, ou impulsos nervosos, e conduzi-las até o corpo celular. Aqui, a informação é processada e novos impulsos são gerados.
 
 Existe também uma ramificação prolongada única chamada axônio, responsável por transmitir os impulsos do corpo celular para suas extremidades. As extremidades do axônio são conectadas com dendritos de outros neurônios pelos pontos de contato chamados de sinapses, conforme ilustra a figura a seguir.
 
 ![Estrutura de um neurônio biológico](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Estrutura%20de%20um%20neur%C3%B4nio%20biol%C3%B3gico.png)
 
-É por meio das sinapses que os neurônios se unem funcionalmente, formando redes neurais. As sinapses funcionam como válvulas e são capazes de controlar a transmissão de impulsos - isto é, o fluxo da informação - entre os neurônios na rede neural (BRAGA, CARVALHO e LUDERMIR, 2000). Quando estes impulsos se propagam pelo axônio e chegam até as conexões sinápticas, provocam modificações nas membranas dessas terminações liberando moléculas de vários tipos com o nome genérico de neurotransmissores, que são transmitidos ao longo do terminal do axônio até o dendrito de um outro neurônio. Tais moléculas de neurotransmissores ao se unirem ao dendrito, provocam modificações em sua membrana, resultando em um potencial de ação ou dificultando seu aparecimento.
+É por meio das sinapses que os neurônios se unem funcionalmente, formando redes neurais. As sinapses funcionam como válvulas e são capazes de controlar a transmissão de impulsos - isto é, o fluxo da informação - entre os neurônios na rede neural<sup>[[3]](#ref3)</sup>. Quando estes impulsos se propagam pelo axônio e chegam até as conexões sinápticas, provocam modificações nas membranas dessas terminações liberando moléculas de vários tipos com o nome genérico de neurotransmissores, que são transmitidos ao longo do terminal do axônio até o dendrito de um outro neurônio. Tais moléculas de neurotransmissores ao se unirem ao dendrito, provocam modificações em sua membrana, resultando em um potencial de ação ou dificultando seu aparecimento.
 
-Em cada sinapse, o número de neurotransmissores que podem ser liberados para uma mesma frequência de impulsos do axônio representa a informação armazenada nesta sinapse. A cada vez que uma sinapse é ativada, aumenta-se o número de neurotransmissores liberados na conexão sináptica, reforçando a intensidade de conexão entre dois neurônios (BARRETO, 2002). Este processo é conhecido como facilitação, descrito na Lei de Hebb proposta pelo neuropsicólogo Donald Hebb. Essa lei afirma que a intensidade de uma conexão sináptica entre dois neurônios aumenta quando os dois neurônios estão excitados simultaneamente. Com a possibilidade de variação dos potenciais sinápticos entre os neurônios, as redes neurais podem sofrer alterações estruturais no cérebro, levando à um novo conhecimento ou uma nova experiência.
+Em cada sinapse, o número de neurotransmissores que podem ser liberados para uma mesma frequência de impulsos do axônio representa a informação armazenada nesta sinapse. A cada vez que uma sinapse é ativada, aumenta-se o número de neurotransmissores liberados na conexão sináptica, reforçando a intensidade de conexão entre dois neurônios<sup>[[4]](#ref4)</sup>. Este processo é conhecido como facilitação, descrito na Lei de Hebb proposta pelo neuropsicólogo Donald Hebb. Essa lei afirma que a intensidade de uma conexão sináptica entre dois neurônios aumenta quando os dois neurônios estão excitados simultaneamente. Com a possibilidade de variação dos potenciais sinápticos entre os neurônios, as redes neurais podem sofrer alterações estruturais no cérebro, levando à um novo conhecimento ou uma nova experiência.
 
 Dado o entendimento biológico de um neurônio, segue-se para sua construção artificial. 
 
@@ -70,7 +70,7 @@ Durante o processo de treinamento da rede neural, as saídas reais são comparad
 
 
 
-<sup>[[1]](#ref1)</sup>
+<sup>[[4]](#ref4)</sup>
 
 ***
 
@@ -81,6 +81,13 @@ Durante o processo de treinamento da rede neural, as saídas reais são comparad
 <div>
 <a name="ref2">[2]</a>: FURTADO, M. I. V. Redes Neurais Artificiais: Uma abordagem para sala de aula. [S.l.]. 2019.
 </div>
+<div>
+<a name="ref3">[3]</a>: BRAGA, A.; CARVALHO, A.; LUDERMIR, T. Redes Neurais Artificiais: Teoria e Aplicações. Rio de Janeiro: Livros Técnicos e Científicos Editora S.A., 2000.
+</div>
+<div>
+<a name="ref4">[4]</a>: BARRETO, J. M. Introdução às Redes Neurais Artificiais. Florianópolis. 2002.
+</div>
+
 
 
 
