@@ -66,7 +66,7 @@ Conforme ilustra a FIGURA 7, durante o modo Feedforward, um padrão de entrada �
 
 Da mesma forma, cada uma das unidades de saída zc computam netk como sendo o produto interno dos componentes yj com seus respectivos pesos wkj. Os componentes zk desta camada são obtidos através da aplicação de funções discriminantes para a classificação.
 
-Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante<sup>[[12]](#ref12)</sup>.
+Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante.
 
 
 
