@@ -48,9 +48,9 @@ FIGURA 3 - REDE NEURAL ARTIFICIAL COM UMA CAMADA OCULTA
 
 FONTE: <sup>[[2]](#ref2)</sup>.
 
-As redes neurais possuem dois modos de operação, conhecidos como Feedforward e Propagation, conforme ilustra a FIGURA 5 a seguir
+As redes neurais possuem dois modos de operação, conhecidos como Feedforward e Propagation, conforme ilustra a FIGURA 4 a seguir
 
-FIGURA 5 - MODOS DE OPERAÇÃO DAS REDES NEURAIS
+FIGURA 4 - MODOS DE OPERAÇÃO DAS REDES NEURAIS
 
 ![Modos de operação das redes neurais artificiais](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Modos%20de%20opera%C3%A7%C3%A3o%20das%20redes%20neurais%20artificiais.png)
 
@@ -66,9 +66,9 @@ Neste contexto, existem diversos tipos de algoritmos específicos para determina
 
 Com isso, torna-se possível para as RNA’s resolver problemas complexos, em especial problemas relacionados à classificação, predição, reconhecimento de padrões e controle. A razão desse feito se dá ao fato de que uma Rede Neural Artificial, composta por uma ou mais camadas ocultas com um número adequado de neurônios e seus pesos sinápticos devidamente ajustados, possa aproximar praticamente qualquer função não linear contínua com restrições práticas  em um dado intervalo <sup>[[11]](#ref11)</sup>.
 
-De acordo com <sup>[[12]](#ref12)</sup>, a classe de soluções que podem ser obtidas de redes neurais com duas camadas não é suficiente em aplicações exigentes, pois há muitos problemas para os quais estes discriminantes lineares são insuficientes para induzir ao erro mínimo. Alternativamente, dado um número adequado de camadas ocultas com suas respectivas unidades, pode-se implementar limites de decisão arbitrários, conforme ilustra a FIGURA 6 a seguir.
+De acordo com <sup>[[12]](#ref12)</sup>, a classe de soluções que podem ser obtidas de redes neurais com duas camadas não é suficiente em aplicações exigentes, pois há muitos problemas para os quais estes discriminantes lineares são insuficientes para induzir ao erro mínimo. Alternativamente, dado um número adequado de camadas ocultas com suas respectivas unidades, pode-se implementar limites de decisão arbitrários, conforme ilustra a FIGURA 5 a seguir.
 
-FIGURA 6 - DISCRIMINANTES
+FIGURA 5 - DISCRIMINANTES
 
 ![Discriminantes](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Discriminantes.png)
 
@@ -76,9 +76,9 @@ FONTE: <sup>[[12]](#ref12)</sup>.
 
 A dificuldade em aproximar qualquer função não linear consiste em encontrar os parâmetros corretos desta função. Um dos métodos mais populares para estimar os parâmetros das redes neurais multicamadas de forma supervisionada é baseado em gradiente descendente em erro – o algoritmo de retropropagação. Este método consiste em designar como os parâmetros das camadas ocultas devem ser aprendidos de forma a aproximar a saída obtida à saída desejada da rede. Através deste método, pode-se calcular um erro efetivo para cada unidade oculta e, portanto, derivar uma regra de aprendizado para os parâmetros das unidades das camadas ocultas<sup>[[12]](#ref12)</sup>.
 
-A FIGURA 7 a seguir ilustra uma rede neural artificial de três camadas com d entradas representando o espaço de características, com nh unidades ocultas responsáveis por trazer a não linearidade à rede, e zc unidades de saída representando as classificações.
+A FIGURA 6 a seguir ilustra uma rede neural artificial de três camadas com d entradas representando o espaço de características, com nh unidades ocultas responsáveis por trazer a não linearidade à rede, e zc unidades de saída representando as classificações.
 
-FIGURA 7: Rede neural artificial de três camadas
+FIGURA 6: Rede neural artificial de três camadas
 
 ![Rede neural artificial de três camadas](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Rede%20neural%20artificial%20de%20tr%C3%AAs%20camadas.png)
 
@@ -88,9 +88,13 @@ Conforme ilustra a FIGURA 7, durante o modo Feedforward, um padrão de entrada �
 
 Da mesma forma, cada uma das unidades de saída zc computam netk como sendo o produto interno dos componentes yj com seus respectivos pesos wkj. Os componentes zk desta camada são obtidos através da aplicação de funções discriminantes para a classificação.
 
-Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 2 adiante.
+Durante o processo de treinamento da rede neural, as saídas reais são comparadas com as saídas desejadas através da função erro, e qualquer diferença entre as saídas é utilizada no treinamento dos parâmetros em toda a rede. Dessa forma, esta função é minimizada quando seus parâmetros são aprendidos de forma a aproximar a saída real da rede com a saída desejada. O processo de aprendizagem dos parâmetros da rede neural se dá através do gradiente, e este é definido como a velocidade com que os pesos e vieses de uma unidade se altera conforme o aprendizado da rede neural. O gradiente de uma unidade qualquer da rede neural pode ser encontrado através da Equação 1 adiante.
 
-<img src="https://latex.codecogs.com/gif.latex?\Delta w_m_n=-\eta\ \frac{\partial J}{\partial w_m_n} \ \ \ \ \ \ \ \ (Eq. \ 2)" /> 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\Delta w_m_n=-\eta\ \frac{\partial J}{\partial w_m_n} \ \ \ \ \ \ \ \ (1)" /> 
+</div>
+<br>
 
 Onde:
 * <img src="https://latex.codecogs.com/gif.latex?\Delta w_m_n" /> é o gradiente da unidade _n_ da camada _m_;
@@ -98,22 +102,45 @@ Onde:
 * <img src="https://latex.codecogs.com/gif.latex?\partial J" /> é a derivada da função custo;
 * A derivada parcial de <img src="https://latex.codecogs.com/gif.latex?\partial J" /> em relação à <img src="https://latex.codecogs.com/gif.latex?\partial w_m_n" /> diz respeito a quanto uma mudança em <img src="https://latex.codecogs.com/gif.latex?\partial w_m_n" /> afeta <img src="https://latex.codecogs.com/gif.latex?\partial J" />
 
+Utilizando a rede neural de três camadas ilustrada na FIGURA 7 como demonstração, pode-se adaptar a Equação 2 à esta rede. Inicialmente, considere-se os pesos w<sub>kj</sub> das unidades _j_ da camada _k_ de saída. Como a função de erro _J_ não é explicitamente dependente de w<sub>kj</sub>, deve-se usar a regra da cadeira para diferenciação, conforme a Equação 2.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\frac{\partial J}{\partial w_k_j}=\frac{\partial J}{\partial net_k}\frac{\partial net_k}{\partial w_k_j}=\delta _k\frac{\partial net_k}{\partial w_k_j} \ \ \ \ \ \ \ \ (2)" />
+</div>
+<br>
 
+De acordo com <sup>[[12]](#ref12)</sup>, o último termo da Equação 2 pode ser simplificado conforme a Equação 3 a seguir.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\frac{\partial net_k}{\partial w_k_j}=y_j \ \ \ \ \ \ \ \ (3)" /> 
+</div>
+<br>
 
+A sensibilidade da unidade _k_ descreve como o erro geral se altera com a ativação desta unidade, e é definida como:
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\delta _k=\frac{\partial J}{\partial net_k} \ \ \ \ \ \ \ \ (4)" /> 
+</div>
+<br>
 
+A Equação 4 pode ser simplificada como:
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\delta _k=-\frac{\partial J}{\partial net_k}=\frac{\partial J}{\partial z_k}\frac{\partial z_k}{\partial net_k}=(t_k-z_k)f'(net_k)y_j \ \ \ \ \ \ \ \ (5)" /> 
+</div>
+<br>
 
+Com isso, tem-se a possibilidade de calcular o gradiente dos pesos da camada _k_, como definido na Equação 6 a seguir.
 
-
-
-
-
-
-
-
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\Delta w_k_j=\eta \delta _k y_j=\eta(t_k-z_k)f'(net_k)y_j \ \ \ \ \ \ \ \ (6)" /> 
+</div>
+<br>
 
 
 
