@@ -155,16 +155,37 @@ Onde:
 * <img src="https://latex.codecogs.com/gif.latex?w_k_j" /> é o valor do peso atual da unidade _j_ da camada _k_;
 * <img src="https://latex.codecogs.com/gif.latex?\Delta w_k_j" /> é o gradiente da unidade _j_ da camada _k_.
 
+Da mesma forma, a regra de aprendizado para os pesos w<sub>ji</sub> das unidades _i_ da camada _j_ pode ser encontrada utilizando a regra da cadeia para diferenciação, pois a função de erro J não é explicitamente dependente de w<sub>ji</sub>. Tem-se:
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\frac{\partial J}{\partial w_j_i}=\frac{\partial J}{\partial y_j}\frac{\partial y_j}{\partial net_j}\frac{\partial net_j}{\partial w_j_i} \ \ \ \ \ \ \ \ (8)" /> 
+</div>
+<br>
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\frac{\partial J}{\partial y_j}=\frac{\partial}{\partial y_j}[\frac{1}{2}\sum_{k=1}^{c}(t_k-z_k)^{2}] \ \ \ \ \ \ \ \ (9)" /> 
+</div>
+<br>
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\frac{\partial J}{\partial y_j}=-\sum_{k=1}^{c}(t_k-z_k)\frac{\partial z_k}{\partial y_j} \ \ \ \ \ \ \ \ (10)" /> 
+</div>
+<br>
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\frac{\partial J}{\partial y_j}=-\sum_{k=1}^{c}(t_k-z_k)\frac{\partial z_k}{\partial net_k}\frac{\partial net_k}{\partial y_j} \ \ \ \ \ \ \ \ (11)" /> 
+</div>
+<br>
 
-
-
-
-
-
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\frac{\partial J}{\partial y_j}=-\sum_{k=1}^{c}(t_k-z_k)f'(net_k)w_j_k \ \ \ \ \ \ \ \ (12)" /> 
+</div>
+<br>
 
 
 
