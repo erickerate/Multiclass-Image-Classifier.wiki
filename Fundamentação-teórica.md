@@ -187,6 +187,33 @@ Da mesma forma, a regra de aprendizado para os pesos w<sub>ji</sub> das unidades
 </div>
 <br>
 
+Na Equação 10 acima, teve-se que usar a regra da cadeia novamente, por não ser possível relacionar diretamente y<sub>j</sub> com z<sub>k</sub>. Na Equação 12, a soma final sobre as unidades de saída expressa como a saída da unidade oculta y<sub>j</sub> afeta o erro em cada unidade de saída. Em analogia a Equação 4, a sensibilidade para uma unidade oculta é definida na Equação 13 a seguir.
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\delta _j=f'(net_j)\sum_{k=1}^{c}w_k_j\delta _k \ \ \ \ \ \ \ \ (13)" /> 
+</div>
+<br>
+
+A Equação 13 acima denota que a sensibilidade em uma unidade oculta é a soma das sensibilidades individuais nas unidades de saída ponderadas pelos pesos _j_ da camada _k_ multiplicados pela derivada da ativação líquida da unidade _j_. Portanto, a regra de aprendizado para os pesos das unidades _j_ da camada oculta _k_ é definida como:
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\Delta w_j_i=\eta x_j \delta _j=\eta x_jf'(net_j)\sum_{k=1}^{c}w_k_j\delta _k \ \ \ \ \ \ \ \ (14)" /> 
+</div>
+<br>
+
+De forma análoga, o processo de aprendizagem do parâmetro peso da unidade _i_ da camada _j_ da rede ocorre em tendência a reduzir o erro, conforme definido na Equação 15 a seguir.
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?w'_j_i=w_j_i+\Delta w_j_i \ \ \ \ \ \ \ \ (15)" /> 
+</div>
+<br>
+
+As Equações 6 e 14 descrevem o funcionamento do algoritmo de retropropagação de erros, pois a cada treinamento, o erro é propagado da camada de saída para as camadas anteriores, de forma a reajusta os pesos conforme a regra de aprendizagem. A essência deste algoritmo consiste na aplicação do conceito de gradiente descendente, onde através da regra da cadeira sob funções contínuas pode-se derivar a função de custo em relação a todos os parâmetros da rede neural.
+
+Tendo conceituado a arquitetura de uma RNA, junto à um dos métodos existentes utilizado para o treinamento supervisionado, segue-se apresentando as técnicas de aprendizado de máquina em arquiteturas com múltiplas camadas de processamento.
 
 
 ***
