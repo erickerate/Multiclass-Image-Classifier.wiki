@@ -215,6 +215,37 @@ As Equações 6 e 14 descrevem o funcionamento do algoritmo de retropropagação
 
 Tendo conceituado a arquitetura de uma RNA, junto à um dos métodos existentes utilizado para o treinamento supervisionado, segue-se apresentando as técnicas de aprendizado de máquina em arquiteturas com múltiplas camadas de processamento.
 
+## Aprendizado profundo
+
+De acordo com <sup>[[13]](#ref13)</sup>, o aprendizado profundo, do inglês Deep Learning, refere-se a um conjunto de técnicas e arquiteturas de aprendizado de máquina, com a diferenciação  de utilizar múltiplas camadas de processamento de informações não lineares. Cada camada contém unidades que transformam os dados de entrada em informações que a próxima camada pode usar para executar uma determinada tarefa preditiva.
+
+Para <sup>[[14]](#ref14)</sup>, o uso das técnicas de aprendizado profundo permitiu um progresso significativo nas áreas de processamento de imagem. Na indústria, estas técnicas são utilizadas para resolver tarefas práticas em uma variedade de campos como visão computacional, processamento de linguagem natural e reconhecimento automático de fala.
+
+Segundo <sup>[[15]](#ref15)</sup>, existem diversas arquiteturas de redes neurais profundas popularmente utilizadas. São elas descritas a seguir.
+
+## Redes neurais convolucionais
+
+Em uma Rede Neural Convolucional (CNN), o termo convolução denota a função matemática de convolução que é um tipo especial de operação linear em que duas funções são multiplicadas para produzir uma terceira função. Esta, por sua vez, expressa como a forma de uma função é modificada pela outra. 
+Existem três tipos de camadas que compõe a CNN, conhecidas como camadas convolucionais, camadas de pooling e camadas totalmente conectadas, como ilustra a FIGURA 8<sup>[[15]](#ref15)</sup> a seguir.
+
+FIGURA 8 - CAMADAS DA ARQUITETURA CNN
+
+![CAMADAS DA ARQUITETURA CNN](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Camadas%20da%20arquitetura%20CNN.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ***
 
@@ -255,8 +286,14 @@ Tendo conceituado a arquitetura de uma RNA, junto à um dos métodos existentes 
 <div>
      <a name="ref12">[12]</a>: RICHARD O. DUDA, P. E. H. D. G. S. Patter Classification. 2ª. ed. [S.l.]: Wiley, 2001.
 </div>
-
-
-
+<div>
+     <a name="ref13">[13]</a>: VALDATI, A. D. B. Inteligência Artificial - IA. Curitiba: Contentus, 2020.
+</div>
+<div>
+     <a name="ref14">[14]</a>: BESSE, P. Neural Networks and Introduction to Deep Learning. [S.l.]. 2017.
+</div>
+<div>
+     <a name="ref15">[15]</a>: BOESCH, G. Deep Neural Network: Os 3 Tipos Populares (MLP, CNN e RNN). viso.ai. Disponivel em: <https://viso.ai/deep-learning/deep-neural-network-three-popular-types/>.
+</div>
 
 
