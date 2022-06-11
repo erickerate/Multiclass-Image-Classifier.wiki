@@ -162,7 +162,7 @@ Com isso, tem-se a possibilidade de calcular o gradiente dos pesos da camada _k_
 
 ***
 
-## Referências
+# Referências
 <div>
      <a name="ref1">[1]</a>: SILVA, J. M. N. Redes Neurais Artificiais: Rede Hopfield e Redes Estocásticas. Niterói. 2003.
 </div>
