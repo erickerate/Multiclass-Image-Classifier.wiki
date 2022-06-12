@@ -71,17 +71,35 @@ No estágio 6) a fim de avaliar a precisão do modelo, são adicionados dados de
 
 Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade de realizar tal operação, iniciando-se uma nova rotina de pipeline para estimar os novos parâmetros do modelo.
 
+# Área de trabalho
 
+O sistema em questão utiliza o conceito de área de trabalho para cada aplicação. Dessa forma, o sistema poderá ter várias aplicações, cada uma com sua área de trabalho operando de forma separada uma das outras, com seus respectivos conjuntos de ferramentas e bancos de dados de imagens necessários para resolver a aplicação.
 
+Uma área de trabalho é o contêiner básico que contém todas as informações relevantes sobre uma aplicação de classificação de imagens multiclasse específico. Mais concretamente, isso inclui todos os componentes exibidos na a seguir.
 
+FIGURA 8 - ÁREA DE TRABALHO
 
+![ÁREA DE TRABALHO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/%C3%81REA%20DE%20TRABALHO.png)
 
+Uma aplicação de classificação é definida em torno de um conjunto de imagens, tanto na parametrização e treinamento da rede neural, como também no ambiente de operação. 
 
+Pelo fato de as técnicas de aprendizado profundo serem baseadas em aprendizado, se faz necessário um banco de dados de imagens para a aplicação. Estas imagens estão dispostas especificamente nos diretórios aprendizagem de treino e teste, como também nos diretórios de resultados.
 
+Durante a tarefa de classificação, as imagens são processadas pelo sistema com base nas parametrizações da aplicação e os resultados da tarefa são encaminhados para o diretório de resultados. Se o resultado da conclusão da tarefa estiver dentro dos requisitos da aplicação, uma marcação em forma de sobreposição com os resultados da classificação será adicionada na imagem. Caso o resultado esteja fora dos requisitos da aplicação, a imagem será encaminhada para o diretório de imagens com erros da aplicação.  Os resultados de teste de uma aplicação podem ser exportados através de um relatório de estatístico de capabilidade, situados em um diretório específico para essa finalidade.
 
+# Interfaces gráficas
 
+O sistema em questão fornece acesso às técnicas de aprendizado profundo por meio das interfaces gráficas que simplificam o processo de implementação de aplicações no contexto de aprendizagem de máquina.
 
+## INTERFACE GRÁFICA DE TREINO E CONFIGURAÇÕES
 
+A interface gráfica de treinamento oferece a possibilidade de coletar, pré-classificar e inspecionar imagens, assim como treinar a rede neural com alguma das implementações de algoritmos de treinamento: _Treinamento Contínuo_ e _Treinamento Clássico_, conforme ilustra a FIGURA 9.
+
+FIGURA 9 - INTERFACE GRÁFICA DE TREINO
+
+![INTERFACE GRÁFICA DE TREINO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20TREINO.png)
+
+O QUADRO 1 a seguir exibe a descrição dos controles da interface de treino ilustrada na FIGURA 9.
 
 
 
@@ -101,13 +119,10 @@ Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade d
      <a name="ref2">[2]</a>: FURTADO, M. I. V. Redes Neurais Artificiais: Uma abordagem para sala de aula. [S.l.]. 2019.
 </div>
 <div>
-     <a name="ref3">[3]</a>: Biblioteca de código aberto para aprendizagem de máquina, disponível em [TensorFlow](tensorflow.org/hub/tutorials/image_classification)
+     <a name="ref3">[3]</a>: Disponível em 
+     <a href="https://www.tensorflow.org/hub/tutorials/image_classification">TensorFlow</a>
 </div>
 <div>
-     <a name="ref4">[4]</a>: Disponível em <docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet>
+     <a name="ref4">[4]</a>: Disponível em 
+     <a href="https://docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet">ImageClassificationTrainer</a>
 </div>
-<div>
-     <a name="ref5">[5]</a>: [[docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet|WikiPage]]
-</div>
-
-My favorite search engine is [Duck Duck Go](https://duckduckgo.com).
