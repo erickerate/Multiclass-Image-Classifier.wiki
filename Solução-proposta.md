@@ -73,13 +73,13 @@ Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade d
 
 # Workspace
 
-O sistema em questão utiliza o conceito de workspace (área de trabalho) para cada aplicação. Dessa forma, o sistema poderá ter várias aplicações, cada uma com sua área de trabalho operando de forma separada uma das outras, com seus respectivos conjuntos de ferramentas e bancos de dados de imagens necessários para resolver a aplicação.
+O sistema em questão utiliza o conceito de workspace (área de trabalho) para cada aplicação. Dessa forma, o sistema poderá ter várias aplicações, cada uma com seu workspace operando de forma separada uma das outras, com seus respectivos conjuntos de ferramentas e bancos de dados de imagens necessários para resolver a aplicação.
 
-Uma área de trabalho é o contêiner básico que contém todas as informações relevantes sobre uma aplicação de classificação de imagens multiclasse específico. Mais concretamente, isso inclui todos os componentes exibidos na a seguir.
+Um workspace é o contêiner básico que contém todas as informações relevantes sobre uma aplicação de classificação de imagens multiclasse específico. Mais concretamente, isso inclui todos os componentes exibidos na a seguir.
 
-FIGURA 8 - ÁREA DE TRABALHO
+FIGURA 8 - WORKSPACE
 
-![ÁREA DE TRABALHO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/%C3%81REA%20DE%20TRABALHO.png)
+![WORKSPACE](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/%C3%81REA%20DE%20TRABALHO.png)
 
 Uma aplicação de classificação é definida em torno de um conjunto de imagens, tanto na parametrização e treinamento da rede neural, como também no ambiente de operação. 
 
