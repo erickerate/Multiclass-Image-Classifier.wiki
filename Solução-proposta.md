@@ -106,3 +106,6 @@ Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade d
 <div>
      <a name="ref4">[4]</a>: Disponível em [ImageClassification](docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet)
 </div>
+<div>
+     <a name="ref4">[4]</a>: Disponível em [ImageClassification](www.google.com.br)
+</div>
