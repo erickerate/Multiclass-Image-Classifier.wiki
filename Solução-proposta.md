@@ -91,7 +91,7 @@ Durante a tarefa de classificação, as imagens são processadas pelo sistema co
 
 O sistema em questão fornece acesso às técnicas de aprendizado profundo por meio das interfaces gráficas que simplificam o processo de implementação de aplicações no contexto de aprendizagem de máquina.
 
-## INTERFACE GRÁFICA DE TREINO E CONFIGURAÇÕES
+## Interface gráfica de treino e configurações
 
 A interface gráfica de treinamento oferece a possibilidade de coletar, pré-classificar e inspecionar imagens, assim como treinar a rede neural com alguma das implementações de algoritmos de treinamento: _Treinamento Contínuo_ e _Treinamento Clássico_, conforme ilustra a FIGURA 9.
 
