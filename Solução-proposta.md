@@ -97,7 +97,7 @@ A interface gráfica de treinamento oferece a possibilidade de coletar, pré-cla
 
 FIGURA 9 - INTERFACE GRÁFICA DE TREINO
 
-![INTERFACE GRÁFICA DE TREINO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/e.png)
+![INTERFACE GRÁFICA DE TREINO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20TREINO.png)
 
 O QUADRO 1 a seguir exibe a descrição dos controles da interface de treino ilustrada na FIGURA 9.
 
