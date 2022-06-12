@@ -135,6 +135,66 @@ A FIGURA 12 ilustra uma possível configuração de ferramentas de geometria ond
 
 Essas ferramentas de geometria serão aplicadas a todo o conjunto de imagens, com base nas coordenadas da amostragem definida. Portanto, é necessário que todo o conjunto de imagens seja padronizado, ou seja, tenham as mesmas características nas mesmas coordenadas.
 
+## Interface gráfica de teste
+
+A interface gráfica de teste consiste em realizar uma rotina de testes com as amostras de imagens da aplicação. Ao iniciar esta rotina, o classificador realiza a tarefa de classificação para cada amostra de imagem junto a avaliação do resultado da tarefa mediante o parâmetro de limite de pontuação mínima exigida pela aplicação. Caso a tarefa não seja bem sucedida, a amostra de imagem é encaminhada ao diretório de erros da aplicação, onde poderá ser classificada manualmente e adicionada à coleção de imagens de treinamento.
+
+A FIGURA 13 exibe o resultado da rotina de teste de um modelo treinado em uma aplicação.
+
+FIGURA 13 - INTERFACE GRÁFICA DE TESTE
+
+![INTERFACE GRÁFICA DE TESTE](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20TESTE.png)
+
+Conforme ilustra a FIGURA 13, a interface em questão expõe os resultados da rotina de teste através de uma listagem contendo todas as tarefas de classificação realizadas. Cada item da lista representa a tarefa de classificação de uma amostra de imagem da aplicação, contendo o nome da amostra de imagem, sua pré-classificação e classe predita, junto a sua pontuação e tempo decorrido na tarefa em milissegundos.
+
+A interface dispõe de uma caixa de seleção para filtrar as amostras de imagens e exibir somente as amostras com tarefas de classificações incorretas, conforme ilustra a FIGURA 14 a seguir.
+
+FIGURA 14 - INTERFACE GRÁFICA DE TESTE COM FILTRO DE SELEÇÃO
+
+![INTERFACE GRÁFICA DE TESTE COM FILTRO DE SELEÇÃO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20TESTE%20COM%20FILTRO%20DE%20SELE%C3%87%C3%83O.png)
+
+Em geral, o objetivo da interface gráfica de teste é ter a possibilidade de testar o modelo treinado com as amostras de imagens do diretório de teste da aplicação, e encaminhar as amostras de imagens que tiveram sua tarefa de classificação mal sucedida para o diretório de erros da aplicação.
+
+## Interface gráfica de erros
+
+A interface gráfica de erros é utilizada para aprimorar o desempenho do modelo treinado. Ela consiste em visualizar as amostras de imagens do diretório de erros da aplicação e oferecer a possibilidade de o usuário realizar feedbacks de classificação manual sob estas amostras de imagens, conforme ilustra a FIGURA 15 seguir.
+
+FIGURA 15 - INTERFACE GRÁFICA DE ERRO
+
+![INTERFACE GRÁFICA DE ERRO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20ERRO.png)
+
+Através do mecanismo de classificação manual da imagem, tem-se a possibilidade de encaminhar a imagem em questão para o diretório de treinamento da classe escolhida. Desta forma, o desempenho da rede neural será aprimorado em treinamentos subsequentes. Este feito parte da premissa de que esta grandeza é favorecida à medida que se aumenta o tamanho das amostras de imagens de treinamento da classe.
+
+## Interface gráfica de operação
+
+A interface gráfica de operação consiste em realizar tarefas de classificação de amostras de imagens avulsas utilizando o modelo treinado, conforme ilustra a FIGURA 16 O objetivo desta interface é simular um ambiente de operação onde é possível realizar tais tarefas com amostras de imagens nunca utilizadas no processo de aprendizagem dos parâmetros do modelo.
+
+FIGURA 16 - INTERFACE GRÁFICA DE OPERAÇÃO
+
+![INTERFACE GRÁFICA DE OPERAÇÃO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20OPERA%C3%87%C3%83O.png)
+
+Esta interface também implementa o aprimoramento de desempenho do modelo através de feedbacks de classificação manual sob as amostras de imagens.
+
+## Interface gráfica de registros
+
+A interface gráfica de registros expõe as atividades realizadas pelo sistema. Durante a execução de atividades como treinamento e teste da rede neural, o sistema registra o progresso de execução destas atividades, suas métricas de desempenho, dentre outras informações relevantes, conforme ilustra a FIGURA 17 a seguir.
+
+FIGURA 17 - INTERFACE GRÁFICA DE REGISTROS
+
+![INTERFACE GRÁFICA DE REGISTROS](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20REGISTROS.png)
+
+O objetivo desta interface é oferece a possibilidade de acompanhamento das atividades realizadas pelo sistema. Por meio disto, pode-se capacitar o usuário com o conhecimento prévio de informações inerentes à atividade em execução.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
