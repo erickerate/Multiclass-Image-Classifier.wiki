@@ -104,8 +104,5 @@ Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade d
      <a name="ref3">[3]</a>: Biblioteca de código aberto para aprendizagem de máquina, disponível em [TensorFlow](tensorflow.org/hub/tutorials/image_classification)
 </div>
 <div>
-     <a name="ref4">[4]</a>: Disponível em [ImageClassification](docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet)
-</div>
-<div>
-     <a name="ref4">[4]</a>: Disponível em [ImageClassification](www.google.com.br)
+     <a name="ref4">[4]</a>: Disponível em <docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet>
 </div>
