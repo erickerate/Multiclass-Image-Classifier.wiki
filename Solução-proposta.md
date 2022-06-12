@@ -99,9 +99,41 @@ FIGURA 9 - INTERFACE GRÁFICA DE TREINO
 
 ![INTERFACE GRÁFICA DE TREINO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/INTERFACE%20GR%C3%81FICA%20DE%20TREINO.png)
 
-O QUADRO 1 a seguir exibe a descrição dos controles da interface de treino ilustrada na FIGURA 9.
+O QUADRO 1 a seguir exibe a descrição dos controles da interface gráfica de treino ilustrada na FIGURA 9.
 
+| **Número**   | **Controle**                          | **Descrição**
+| ------------ | -------------------------------------- | -------------------------------------- 
+| 1            | Área de exibição das imagens da classe | O espaço onde as imagens da classe são exibidas. Tem-se o agrupamento das imagens treinadas e não treinadas, junto a data e hora de modificação das mesmas. Contém a opção de duplo clique com o botão esquerdo para inspecionar a imagem. |
+| 2            | Classes e ações                        | Fornece acesso às classes da aplicação, permitindo a inserção e remoção destas de acordo com os requisitos da aplicação. Contém o menu de clique com o botão direito sob cada classe para edição, assim como a opção de abrir o diretório da classe localizado na área de trabalho da aplicação. |
+| 3            | Informações do modelo treinado         | Exibe a data do último treinamento da rede neural, junto a quantidade de imagens treinadas e pendentes. |
+| 4            | Treinamento                            | Exibe os botões para iniciar um treinamento com as implementações de algoritmo existentes. |
+| 5            | Controle de ações                      | Fornece acesso à possibilidade de alterar a área de trabalho do projeto em execução. Contém a opção de exportar um relatório de capabilidade, que fornece estatísticas gerais e por cada classe da aplicação. O acesso às informações do software se encontra neste controle, bem como a possibilidade de alterar o idioma da aplicação. As configurações do classificador também podem ser alteradas. |
 
+Para realizar as configurações da aplicação, o sistema implementa uma interface que expõe as configurações de identificação da aplicação, assim como as parametrizações do classificador, como ilustra a  FIGURA 10, FIGURA 11 e FIGURA 12.
+
+FIGURA 9 - CONFIGURAÇÕES DE IDENTIFICAÇÃO
+
+![CONFIGURAÇÕES DE IDENTIFICAÇÃO](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/CONFIGURA%C3%87%C3%95ES%20DE%20IDENTIFICA%C3%87%C3%83O.png)
+
+As configurações de identificação servem para atribuir parâmetros de identificação específicos à aplicação. Esses parâmetros são utilizados na exportação de relatórios de capabilidade, e servem como um mecanismo de descrição da aplicação. Através disso, é possível estabelecer critérios de identificação sobre a perspectiva de avaliação do decorrer de desenvolvimento da aplicação.
+
+FIGURA 10 - CONFIGURAÇÕES DO CLASSIFICADOR
+
+![CONFIGURAÇÕES DO CLASSIFICADOR](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/CONFIGURA%C3%87%C3%95ES%20DO%20CLASSIFICADOR.png)
+
+As configurações do classificador dizem respeito aos hyper-parâmetros inerentes ao processo de treinamento da rede neural e também à parâmetros de avaliação durante a rotina de testes do modelo treinado. Diferentemente dos parâmetros da rede neural, os hyper-parâmetros não são naturalmente aprendidos durante o treinamento e, portanto, devem ser configurados manualmente.
+
+FIGURA 11 - CONFIGURAÇÕES DAS FERRAMENTA DE GEOMETRIA
+
+![CONFIGURAÇÕES DAS FERRAMENTA DE GEOMETRIA](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/CONFIGURA%C3%87%C3%95ES%20DAS%20FERRAMENTA%20DE%20GEOMETRIA.png)
+
+As configurações das ferramentas de geometria incluem a capacidade de delimitar regiões de interesse e aplicar máscaras nas imagens utilizadas pela aplicação. A delimitação manual da região de interesse nos conjuntos de imagens de treino e teste garante a utilização de uma menor quantidade de pixels, na premissa de que haja um ganho de desempenho no processo de análise feita pelo classificador, pois consiste em recortar a imagem deixando somente características inerentes à classe, excluindo informações irrelevantes do ponto de vista do classificador. 
+
+Quando uma máscara é aplicada à uma imagem, os valores dos pixels da imagem na região de amostragem são sobrepostos com os valores dos pixels da máscara. Dessa forma, qualquer informação de imagem disposta na região de amostragem terá o seu valor redefinido de tal forma que seu novo valor não influenciará as tomadas de decisões do classificador.
+
+A FIGURA 12 ilustra uma possível configuração de ferramentas de geometria onde é delimitado uma região de interesse circular destacada na cor vermelha em torno do anel, junto a aplicação de uma máscara no interior do anel.
+
+Essas ferramentas de geometria serão aplicadas a todo o conjunto de imagens, com base nas coordenadas da amostragem definida. Portanto, é necessário que todo o conjunto de imagens seja padronizado, ou seja, tenham as mesmas características nas mesmas coordenadas.
 
 
 
