@@ -101,8 +101,8 @@ Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade d
      <a name="ref2">[2]</a>: FURTADO, M. I. V. Redes Neurais Artificiais: Uma abordagem para sala de aula. [S.l.]. 2019.
 </div>
 <div>
-     <a name="ref3">[3]</a>: Biblioteca de código aberto para aprendizagem de máquina, disponível em: tensorflow.org/hub/tutorials/image_classification
+     <a name="ref3">[3]</a>: Biblioteca de código aberto para aprendizagem de máquina, disponível em [TensorFlow](tensorflow.org/hub/tutorials/image_classification)
 </div>
 <div>
-     <a name="ref4">[4]</a>: Disponível em docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet
+     <a name="ref4">[4]</a>: Disponível em [ImageClassification](docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet)
 </div>
