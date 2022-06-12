@@ -106,3 +106,8 @@ Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade d
 <div>
      <a name="ref4">[4]</a>: Disponível em <docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet>
 </div>
+<div>
+     <a name="ref5">[5]</a>: [[docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet|WikiPage]]
+</div>
+
+My favorite search engine is [Duck Duck Go](https://duckduckgo.com).
