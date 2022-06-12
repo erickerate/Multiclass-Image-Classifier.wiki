@@ -71,7 +71,7 @@ No estágio 6) a fim de avaliar a precisão do modelo, são adicionados dados de
 
 Caso haja a necessidade de realizar um novo treinamento, existe a possiblidade de realizar tal operação, iniciando-se uma nova rotina de pipeline para estimar os novos parâmetros do modelo.
 
-# Area de trabalho
+# Área de trabalho
 
 O sistema em questão utiliza o conceito de área de trabalho para cada aplicação. Dessa forma, o sistema poderá ter várias aplicações, cada uma com sua área de trabalho operando de forma separada uma das outras, com seus respectivos conjuntos de ferramentas e bancos de dados de imagens necessários para resolver a aplicação.
 
