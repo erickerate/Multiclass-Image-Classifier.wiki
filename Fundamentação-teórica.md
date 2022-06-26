@@ -230,11 +230,11 @@ Após a conceituação das características de uma CNN, deu-se início a abordag
 
 De acordo com <sup>[[16]](#ref16)</sup>, a intuição por trás da utilização de uma rede neural profunda é que as múltiplas camadas ocultas proporcionam uma vantagem conveniente em aprender a resolver problemas complexos de reconhecimento de padrões. No entanto, à medida que múltiplas camadas ocultas são adicionadas às redes neurais, o seu desempenho pode saturar e eventualmente degradar.
 
-Este fenômeno é conhecido como problema de Vanishing Gradient (gradiente de fuga). Este problema dificulta o aprendizado e o ajuste dos parâmetros das camadas anteriores da rede, pois o processo de determinação do gradiente e envio de volta para a próxima camada ocultada ocorre até que a camada de entrada seja alcançada. Com o gradiente tornando-se menor à medida que atinge as camadas próximas à extremidade de entrada do modelo, os pesos e vieses destas camadas serão atualizados muito vagarosamente ou permanecerão os mesmos. Com isso, o treinamento do modelo não convergirá e a precisão começará degradar lentamente<sup>[[17]](#ref17)</sup>.
+Este fenômeno é conhecido como problema de Vanishing Gradient (gradiente de fuga). Este problema dificulta o aprendizado e o ajuste dos parâmetros das camadas anteriores da rede, pois o processo de determinação do gradiente e envio de volta para a próxima camada ocultada ocorre até que a camada de entrada seja alcançada. Com o gradiente tornando-se menor à medida que atinge as camadas próximas à extremidade de entrada do modelo, os pesos e vieses destas camadas serão atualizados muito vagarosamente ou permanecerão os mesmos. Com isso, o treinamento do modelo não convergirá e a precisão começará degradar lentamente<sup>[[12]](#ref12)</sup>.
 
-Para <sup>[[18]](#ref18)</sup>, existem vários métodos que ajudam a superar do gradiente de fuga, como Hierarquia de vários níveis, memória de longo prazo e redes neurais residuais.
+Para <sup>[[12]](#ref12)</sup>, existem vários métodos que ajudam a superar do gradiente de fuga, como Hierarquia de vários níveis, memória de longo prazo e redes neurais residuais.
 
-As redes neurais residuais não foram introduzidas para resolver o problema do gradiente de fuga, mas possuem uma característica que as diferenciam das outras redes neurais – as conexões residuais. Através destas conexões, uma técnica chamada de “pular conexões” é utilizada para transmitir informações das camadas anteriores do modelo para camadas posteriores, conforme ilustra a FIGURA 9<sup>[[19]](#ref19)</sup> a seguir. A possibilidade de saltar conexões trás o benefício de pular as camadas da rede que estão prejudicando o desempenho do modelo. 
+As redes neurais residuais não foram introduzidas para resolver o problema do gradiente de fuga, mas possuem uma característica que as diferenciam das outras redes neurais – as conexões residuais. Através destas conexões, uma técnica chamada de “pular conexões” é utilizada para transmitir informações das camadas anteriores do modelo para camadas posteriores, conforme ilustra a FIGURA 9<sup>[[16]](#ref16)</sup> a seguir. A possibilidade de saltar conexões trás o benefício de pular as camadas da rede que estão prejudicando o desempenho do modelo. 
 
 FIGURA 9 - TIPOS DE BLOCOS RESIDUAIS
 
@@ -246,9 +246,9 @@ Concluída a revisão teórica das redes neurais artificiais, segue-se para a te
 
 # Capabilidade de processo
 
-De acordo com <sup>[[20]](#ref20)</sup>, a análise da Capabilidade de Processo é um procedimento para avaliar a condição de um processo em atender às especificações de determinada característica. Afirma ainda que esta análise visa determinar o comportamento do processo, de modo que as tolerâncias de cada projeto possam ser satisfeitas com os recursos disponíveis, ou então, na especificação de características de novos equipamentos produtivos ou na comparação de processos com diferentes equipamentos.
+De acordo com <sup>[[17]](#ref17)</sup>, a análise da Capabilidade de Processo é um procedimento para avaliar a condição de um processo em atender às especificações de determinada característica. Afirma ainda que esta análise visa determinar o comportamento do processo, de modo que as tolerâncias de cada projeto possam ser satisfeitas com os recursos disponíveis, ou então, na especificação de características de novos equipamentos produtivos ou na comparação de processos com diferentes equipamentos.
 
-Em termos matemáticos, a análise da Capabilidade de Processo é desenvolvida mediante a aplicação de técnicas estatísticas que permitem determinar o modelo probabilístico da saída do processo, sua dispersão e localização, tendo como referência os limites de tolerância especificados em projeto. Com base neste modelo, é possível realizar inferências que descrevam adequadamente o seu comportamento<sup>[[20]](#ref20)</sup>.
+Em termos matemáticos, a análise da Capabilidade de Processo é desenvolvida mediante a aplicação de técnicas estatísticas que permitem determinar o modelo probabilístico da saída do processo, sua dispersão e localização, tendo como referência os limites de tolerância especificados em projeto. Com base neste modelo, é possível realizar inferências que descrevam adequadamente o seu comportamento<sup>[[17]](#ref17)</sup>.
 
 A capabilidade pode ser especificada por meio de índices que quantificam o nível de desempenho do processo em atender as especificações de projeto. Neste trabalho, empregou-se o Índice de Capacidade Potencial – Cp, definido como uma medida de capacidade que não considera a localização do processo no campo de tolerância. É determinado pelo quociente entre a dimensão  da faixa de tolerância especificada e a variação do natural do processo, definida pela amplitude de seis desvios-padrão do processo, como denota a Equação 16 a seguir.
 
@@ -309,7 +309,7 @@ O emprego da capabilidade neste projeto tem como objetivo atender a demanda do c
      <a name="ref11">[11]</a>: HAYKIN, S. Redes Neurais: Princípios e prática. São Paulo: Bookman, 2000.
 </div>
 <div>
-     <a name="ref12">[12]</a>: RICHARD O. DUDA, P. E. H. D. G. S. Patter Classification. 2ª. ed. [S.l.]: Wiley, 2001.
+     <a name="ref12">[12]</a>: DUDA, R. O.; HART, P. E.; STORK, D. G. Patter Classification. 2ª. ed. [S.l.]: Wiley, 2001.
 </div>
 <div>
      <a name="ref13">[13]</a>: VALDATI, A. D. B. Inteligência Artificial - IA. Curitiba: Contentus, 2020.
@@ -318,20 +318,11 @@ O emprego da capabilidade neste projeto tem como objetivo atender a demanda do c
      <a name="ref14">[14]</a>: BESSE, P. Neural Networks and Introduction to Deep Learning. [S.l.]. 2017.
 </div>
 <div>
-     <a name="ref15">[15]</a>: BOESCH, G. Deep Neural Network: Os 3 Tipos Populares (MLP, CNN e RNN). viso.ai. Disponivel em: <https://viso.ai/deep-learning/deep-neural-network-three-popular-types/>.
+     <a name="ref15">[15]</a>: DU, W. et al. Review on the Applications of Deep Learning in the Analysis of Gastrointestinal Endoscopy Images. IEEE Access, v. 7, p. 142053-142069, 2019. ISSN 10.1109/ACCESS.2019.2944676.
 </div>
 <div>
-     <a name="ref16">[16]</a>: EAM, G. L. Introdução à Resnet ou Rede Residual. Great Learning, 2020. Disponivel em: <https://www.mygreatlearning.com/blog/resnet/>. Acesso em: 22 maio 2022.
+     <a name="ref16">[16]</a>: ZHANG, A. et al. Dive into Deep Learning. [S.l.]: [s.n.], 2021.
 </div>
 <div>
-     <a name="ref17">[17]</a>: CAPÍTULO 33 – Por que as Redes Neurais Profundas São Difíceis de Treinar. Deep Learning Book. Disponivel em: <https://www.deeplearningbook.com.br/por-que-as-redes-neurais-profundas-sao-dificeis-de-treinar/>. Acesso em: 22 maio 2022.
-</div>
-<div>
-     <a name="ref18">[18]</a>: VERMA, Y. Resolvendo o problema do gradiente que desaparece: um guia para iniciantes. Analytics India Magazine, 2021. Disponivel em: <https://analyticsindiamag.com/addressing-the-vanishing-gradient-problem-a-guide-for-beginners/>. Acesso em: 23 maio 2022.
-</div>
-<div>
-     <a name="ref19">[19]</a>: RESIDUAL Networks (ResNet). Dive into Deep Learning. Disponivel em: <https://d2l.ai/chapter_convolutional-modern/resnet.html>. Acesso em: 23 maio 2022.
-</div>
-<div>
-     <a name="ref20">[20]</a>: BAYEUX, C. Análise da capabilidade de processos. Centro de qualidade, segurança e produtividade, abr. 2001. Disponivel em: <https://www.qsp.org.br/biblioteca/pdf/analise.pdf>.
+     <a name="ref17">[17]</a>: KANE, V. E. Process capability indices. Journal of quality technology, v. 18, n. 1, p. 41--52, 1986.
 </div>
