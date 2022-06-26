@@ -250,13 +250,7 @@ De acordo com <sup>[[17]](#ref17)</sup>, a análise da Capabilidade de Processo 
 
 Em termos matemáticos, a análise da Capabilidade de Processo é desenvolvida mediante a aplicação de técnicas estatísticas que permitem determinar o modelo probabilístico da saída do processo, sua dispersão e localização, tendo como referência os limites de tolerância especificados em projeto. Com base neste modelo, é possível realizar inferências que descrevam adequadamente o seu comportamento<sup>[[17]](#ref17)</sup>.
 
-A capabilidade pode ser especificada por meio de índices que quantificam o nível de desempenho do processo em atender as especificações de projeto. Neste trabalho, empregou-se o Índice de Capacidade Potencial – Cp, definido como uma medida de capacidade que não considera a localização do processo no campo de tolerância. É determinado pelo quociente entre a dimensão  da faixa de tolerância especificada e a variação do natural do processo, definida pela amplitude de seis desvios-padrão do processo, como denota a Equação 16 a seguir.
-
-O emprego da capabilidade neste projeto tem como objetivo atender a demanda do controle estatístico de processo na indústria. 
-
-
-
-
+A capabilidade pode ser especificada por meio de índices que quantificam o nível de desempenho do processo em atender as especificações de projeto. Neste trabalho, empregou-se o Índice de Capacidade Potencial (CP) determinado pelo quociente entre a dimensão  da faixa de tolerância especificada e a variação do natural do processo, afim de atender a demanda do controle estatístico de processo na indústria.
 
 
 
