@@ -290,7 +290,7 @@ Onde:
 
 A classificação do nível de precisão do índice Kappa é descrito por <sup>[[10]](#ref10)</sup>, onde caracterizam as faixas possíveis para a estatística Kappa em três segmentos dependendo da concordância entre as previsões do modelo e os valores de referência: 1) Forte concordância para um valor maior que 0,80; 2) Concordância moderada para um valor entre 0,40 e 0,80 e 3) Baixa concordância para um valor abaixo de 0,40.
 
-Para  <sup>[[9]](#ref9)</sup>, o fato de a estatística Kappa ser normalmente distribuída possibilita calcular os intervalos de confiança em torno do valor da estatística Kappa através da variância aproximada da amostra, assim como realizar o teste de significância para esta estatística, como descrito na Equação 8 e 13 respectivamente.
+Para  <sup>[[9]](#ref9)</sup>, o fato de a estatística Kappa ser normalmente distribuída, torna-se possível calcular os intervalos de confiança em torno do valor da estatística. Isso ocorre através da variância aproximada da amostra, assim como a realização do teste de significância para esta estatística, como descrito na Equação 8 e 13 respectivamente.
 
 <br>
 <div align="center">
@@ -330,7 +330,7 @@ O teste de significância Z determina se a concordância entre os dados da class
 </div>
 <br>
 
-Dado a hipótese nula H0:K = 0 em que a concordância entre os dados da classificação e os dados de referência é igual a uma classificação aleatória, e a alternativa H1:K ≠ 0 em que a concordância entre os dados da classificação e os dados de referência é significativamente melhor do que uma classificação aleatória, H0 é rejeitado se Z >= Z<sub>α</sub>, onde Z<sub>α</sub> é o nível de confiança do teste Z. 
+Dado a hipótese nula H0:K = 0 em que a concordância entre os dados da classificação e os dados de referência é igual a uma classificação aleatória. A alternativa H1:K ≠ 0 em que a concordância entre os dados da classificação e os dados de referência é significativamente melhor do que uma classificação aleatória, H0 é rejeitado se Z >= Z<sub>α</sub>, onde Z<sub>α</sub> é o nível de confiança do teste Z. 
 
 Utilizando um nível de confiança de 95%, o valor crítico seria 1,96. Portanto, se o valor absoluto do teste de significância Z for maior que 1,96, conclui-se que o resultado da estatística Kappa é significativo e melhor do que uma classificação aleatória <sup>[[9]](#ref9)</sup>.
 
