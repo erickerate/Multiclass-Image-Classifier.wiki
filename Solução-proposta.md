@@ -247,6 +247,33 @@ De acordo com <sup>[[5]](#ref5)</sup>, a função de distribuição cumulativa �
 
 Desta forma, assumindo as variáveis aleatórias como sendo as probabilidades das classificações obtidas de uma rotina de teste aleatória, e x como sendo o limite de probabilidade mínima estabelecida pelo projeto, utilizou-se a função de distribuição cumulativa para calcular a probabilidade de ocorrência de classificações com probabilidades inferiores a _x_.
 
+## Índice de capabilidade de processo CP
+
+De acordo com <sup>[[7]](#ref7)</sup>, índices de capabilidade projetados para processos normais fornecem resultados errôneos para processo não normais. Sobre estas circunstâncias, inúmeros métodos foram propostos para estimar estes índices. Este trabalho utiliza a estimação do índice de capabilidade potencial CP proposta por <sup>[[7]](#ref7)</sup> para processos não normais, como define a Equação 7 a seguir.
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?CP=\frac{USL-LSL}{Up-Lp} \ \ \ \ \ \ \ \ (7)" /> 
+</div>
+<br>
+
+Onde:
+* _Cp_ é a capabilidade potencial do processo;
+* _USL_ é o limite superior de tolerância;
+* _LSL_ é o limite inferior de tolerância;
+* _Up_ é o percentil 99,865;
+* _Lp_ é o percentil 0,135;
+
+Os valores mínimos para a capacidade de um processo são relativos às características inerentes ao processo. Para <sup>[[8]](#ref8)</sup>, diversos critérios de avaliação podem ser adotados, sendo os valores mínimos recomendados ilustrado na FIGURA 18 a seguir.
+
+
+
+
+
+
+
+
+
 
 
 ***
@@ -271,4 +298,10 @@ Desta forma, assumindo as variáveis aleatórias como sendo as probabilidades da
 </div>
 <div>
      <a name="ref6">[6]</a>: ARJUR K. GUPTA, S. N. Handbook of beta distribution and its applications. 1ª. ed. [S.l.]: CRC Press.
+</div>
+<div>
+     <a name="ref7">[7]</a>: SAFDAR, D. S. et al. Process Capability Indices under Non-Normality Conditions using Johnson Systems. International Journal of Advanced Computer Science and Applications, Nottingham, 2019. 292-294.
+</div>
+<div>
+     <a name="ref8">[8]</a>: MONTGOMERY, D. C. Introdução ao controle estatístico da qualidade. 7ª. ed. [S.l.]: LTC.
 </div>
