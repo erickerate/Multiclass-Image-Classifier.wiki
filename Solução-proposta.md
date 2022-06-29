@@ -199,14 +199,53 @@ Tendo em vista o conjunto de valores possíveis definidos no intervalo de [0, 1]
 
 A função densidade de probabilidade da distribuição beta em que o limite inferior e superior são 0 e 1, respectivamente, é definida na Equação 1 a seguir<sup>[[5]](#ref5)</sup>.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(x)=\frac{x^{v-1}(1-x)^{w-1}}{B(v,w)} \ \ \ \ \ \ \ \ (1)" /> 
+</div>
+<br>
 
+Na função acima, _B(v,w)_ é a função beta com parâmetros de forma _v_ e _w_ definida como na Equação 2 a seguir<sup>[[5]](#ref5)</sup>.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?B(v,w)=\int_{0}^{1}u^{v-1}(1-u)^{w-1}du \ \ \ \ \ \ \ \ (2)" /> 
+</div>
+<br>
 
+A função beta incompleta, uma generalização da função beta, é a função de distribuição cumulativa definida como na Equação 3 a seguir<sup>[[6]](#ref6)</sup>.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?B(v,w)=\int_{0}^{x}u^{v-1}(1-u)^{w-1}du \ \ \ \ \ \ \ \ (3)" /> 
+</div>
+<br>
 
+Os parâmetros de forma v e w podem ser estimados pelo método de máxima verossimilhança ou através do método dos momentos. De acordo com <sup>[[5]](#ref5)</sup>, as equações de máxima verossimilhança para a distribuição beta não têm solução fechada. 
 
+Utilizou-se o método dos momentos para estimar os parâmetros _v_ e _w_, como descrito na Equação 4 e 5 a seguir.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?v=\bar{x}(\frac{\bar{x}(1-\bar{x})}{s^{2}}-1) \ \ \ \ \ \ \ \ (4)" /> 
+</div>
+<br>
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?w=(1-\bar{x})(\frac{\bar{x}(1-\bar{x})}{s^{2}}-1) \ \ \ \ \ \ \ \ (5)" /> 
+</div>
+<br>
+
+De acordo com <sup>[[5]](#ref5)</sup>, a função de distribuição cumulativa é a probabilidade de que a variável aleatória obtenha um valor menor ou igual a _x_, como define a Equação 6 a seguir.
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?f(x)=Pr[X\leq x]=\alpha  \ \ \ \ \ \ \ \ (6)" /> 
+</div>
+<br>
+
+Desta forma, assumindo as variáveis aleatórias como sendo as probabilidades das classificações obtidas de uma rotina de teste aleatória, e x como sendo o limite de probabilidade mínima estabelecida pelo projeto, utilizou-se a função de distribuição cumulativa para calcular a probabilidade de ocorrência de classificações com probabilidades inferiores a _x_.
 
 
 
@@ -230,4 +269,6 @@ A função densidade de probabilidade da distribuição beta em que o limite inf
 <div>
      <a name="ref5">[5]</a>: CATHERINE FORBES, M. E. N. H. B. P. Statistical Distributions. 4ª. ed. [S.l.]: WILEY, 2010.
 </div>
-
+<div>
+     <a name="ref6">[6]</a>: ARJUR K. GUPTA, S. N. Handbook of beta distribution and its applications. 1ª. ed. [S.l.]: CRC Press.
+</div>
