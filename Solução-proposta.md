@@ -284,9 +284,71 @@ A definição do índice Kappa é descrita na Equação 8 a seguir.
 Onde:
 * _k_ é o número de linhas da matriz de confusão;
 * _n_ é o número total de observações;
-* _niiLSL_ é o limite inferior de tolerância;
-* _Up_ é o percentil 99,865;
-* _Lp_ é o percentil 0,135;
+* n<sub>ii</sub> é o valor observado na linha _i_ e coluna _i_;
+* n<sub>i+</sub> são os totais marginais da linha _i_;
+* n<sub>+i</sub> são os totais marginais da coluna _i_;
+
+A classificação do nível de precisão do índice Kappa é descrito por <sup>[[10]](#ref10)</sup>, onde caracterizam as faixas possíveis para a estatística Kappa em três segmentos dependendo da concordância entre as previsões do modelo e os valores de referência: 1) Forte concordância para um valor maior que 0,80; 2) Concordância moderada para um valor entre 0,40 e 0,80 e 3) Baixa concordância para um valor abaixo de 0,40.
+
+Para  <sup>[[9]](#ref9)</sup>, o fato de a estatística Kappa ser normalmente distribuída possibilita calcular os intervalos de confiança em torno do valor da estatística Kappa através da variância aproximada da amostra, assim como realizar o teste de significância para esta estatística, como descrito na Equação 8 e 13 respectivamente.
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?var(K)=\frac{1}{n}\{\frac{\theta_{1}(1-\theta_{1})}{(1-\theta_{2})^{2}}\frac{2(1-\theta_{1})(2\theta_{1}\theta_{2}-\theta_{3})}{(1-\theta_{2})^{3}}\frac{(1-\theta_{1})^{2}(\theta_{4}-4\theta_{2}^{2})}{(1-\theta_{2})^{4}}\} \ \ \ \ \ \ \ \ (8)" /> 
+</div>
+<br>
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\theta_{1}=\frac{1}{n}\sum_{i=1}^{k}n_{ii} \ \ \ \ \ \ \ \ (9)" /> 
+</div>
+<br>
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\theta_{2}=\frac{1}{n^2}\sum_{i=1}^{k}n_{i+}n_{+i} \ \ \ \ \ \ \ \ (10)" /> 
+</div>
+<br>
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\theta_{3}=\frac{1}{n^2}\sum_{i=1}^{k}n_{ii}(n_{i+}+n_{+i}) \ \ \ \ \ \ \ \ (11)" /> 
+</div>
+<br>
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?\theta_{4}=\frac{1}{n^3}\sum_{i=1}^{k}\sum_{j=1}^{k}n_{ij}(n_{j+}+n_{+i})^2 \ \ \ \ \ \ \ \ (12)" /> 
+</div>
+<br>
+
+O teste de significância Z determina se a concordância entre os dados da classificação e os dados de referência é significativamente melhor do que uma classificação aleatória.
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?Z=\frac{K}{\sqrt{var(K))}} \ \ \ \ \ \ \ \ (13)" /> 
+</div>
+<br>
+
+Dado a hipótese nula H0:K = 0 em que a concordância entre os dados da classificação e os dados de referência é igual a uma classificação aleatória, e a alternativa H1:K ≠ 0 em que a concordância entre os dados da classificação e os dados de referência é significativamente melhor do que uma classificação aleatória, H0 é rejeitado se Z >= Z<sub>α</sub>, onde Z<sub>α</sub> é o nível de confiança do teste Z. 
+
+Utilizando um nível de confiança de 95%, o valor crítico seria 1,96. Portanto, se o valor absoluto do teste de significância Z for maior que 1,96, conclui-se que o resultado da estatística Kappa é significativo e melhor do que uma classificação aleatória <sup>[[9]](#ref9)</sup>.
+
+Para avaliar se dois valores Kappa independentes e, portanto, duas matrizes de confusão, são significativamente diferentes, utiliza-se a Equação 14 a seguir.
+
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?Z=\frac{|K_{1}-K_{2}|}{\sqrt{var(K_{1})}+\sqrt{var(K_{2})}} \ \ \ \ \ \ \ \ (14)" /> 
+</div>
+<br>
+
+Dado a hipótese nula H0:(K1 – K2) = 0 em que os dois avaliadores são iguais, e a alternativa H1:(K1 – K2) ≠ 0 em que os dois avaliadores são significativamente diferentes, H0 é rejeitado se Z >= Z<sub>α</sub>, onde Z<sub>α</sub> é o nível de confiança do teste Z. 
+
+
+
+
+
+
 
 ***
 
@@ -319,4 +381,7 @@ Onde:
 </div>
 <div>
      <a name="ref9">[9]</a>: CONGALTON, R. G. Assessing the Accuracy of Remotely Sensed Data. [S.l.]: CRC Press.
+</div>
+<div>
+     <a name="ref10">[10]</a>: J. RICHARD LANDIS, G. G. K. The Measurement of Observer Agreement for Categorical Data. International Biometric Society, 02 jun. 2020. 159-174.
 </div>
