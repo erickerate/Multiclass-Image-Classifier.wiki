@@ -269,12 +269,24 @@ Os valores mínimos para a capacidade de um processo são relativos às caracter
 FIGURA 18 - VALORES MÍNIMOS RECOMENDADOS PARA CP<sup>[[8]](#ref8)</sup>
 ![VALORES MÍNIMOS RECOMENDADOS PARA CP](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/VALORES%20M%C3%8DNIMOS%20RECOMENDADOS%20CP.png)
 
+## Estatística Kappa
 
+De acordo com  <sup>[[9]](#ref9)</sup>, a análise Kappa é uma técnica multivariada discreta utilizada na avaliação da acurácia para determinar estatisticamente se uma matriz de confusão é significativamente diferente de outra. O resultado desta avaliação é uma estatística de concordância ou precisão. Esta medida de concordância é fundamentada na diferença entre a concordância real na matriz de confusão (concordância entre os dados da classificação e os dados de referência) e a concordância aleatória representada pelos totais marginais. 
 
+A definição do índice Kappa é descrita na Equação 8 a seguir.
 
+<br>
+<div align="center">
+<img src="https://latex.codecogs.com/gif.latex?Kappa=\frac{n\sum_{i=1}^{k}n_{ii}-\sum_{i=1}^{k}n_{i+}n_{+i}}{n^{2}-\sum_{i=1}^{k}n_{i+}n_{+i}} \ \ \ \ \ \ \ \ (8)" /> 
+</div>
+<br>
 
-
-
+Onde:
+* _k_ é o número de linhas da matriz de confusão;
+* _n_ é o número total de observações;
+* _niiLSL_ é o limite inferior de tolerância;
+* _Up_ é o percentil 99,865;
+* _Lp_ é o percentil 0,135;
 
 ***
 
@@ -304,4 +316,7 @@ FIGURA 18 - VALORES MÍNIMOS RECOMENDADOS PARA CP<sup>[[8]](#ref8)</sup>
 </div>
 <div>
      <a name="ref8">[8]</a>: MONTGOMERY, D. C. Introdução ao controle estatístico da qualidade. 7ª. ed. [S.l.]: LTC.
+</div>
+<div>
+     <a name="ref9">[9]</a>: CONGALTON, R. G. Assessing the Accuracy of Remotely Sensed Data. [S.l.]: CRC Press.
 </div>
