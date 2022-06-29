@@ -185,6 +185,7 @@ FIGURA 17 - INTERFACE GRÁFICA DE REGISTROS
 
 O objetivo desta interface é oferece a possibilidade de acompanhamento das atividades realizadas pelo sistema. Por meio disto, pode-se capacitar o usuário com o conhecimento prévio de informações inerentes à atividade em execução.
 
+# Avaliação do sistema proposto
 
 
 
