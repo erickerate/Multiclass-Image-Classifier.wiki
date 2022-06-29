@@ -326,7 +326,7 @@ O teste de significância Z determina se a concordância entre os dados da class
 
 <br>
 <div align="center">
-<img src="https://latex.codecogs.com/gif.latex?Z=\frac{K}{\sqrt{var(K))}} \ \ \ \ \ \ \ \ (13)" /> 
+<img src="https://latex.codecogs.com/gif.latex?Z=\frac{K}{\sqrt{var(K)}} \ \ \ \ \ \ \ \ (13)" /> 
 </div>
 <br>
 
