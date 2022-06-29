@@ -266,8 +266,8 @@ Onde:
 
 Os valores mínimos para a capacidade de um processo são relativos às características inerentes ao processo. Para <sup>[[8]](#ref8)</sup>, diversos critérios de avaliação podem ser adotados, sendo os valores mínimos recomendados ilustrado na FIGURA 18 a seguir.
 
-
-
+FIGURA 18 - VALORES MÍNIMOS RECOMENDADOS PARA CP<sup>[[8]](#ref8)</sup>
+![VALORES MÍNIMOS RECOMENDADOS PARA CP](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/VALORES%20M%C3%8DNIMOS%20RECOMENDADOS%20CP.png)
 
 
 
