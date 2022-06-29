@@ -189,7 +189,15 @@ O objetivo desta interface é oferece a possibilidade de acompanhamento das ativ
 
 Depois de ter finalizado o processo de construção do modelo de aprendizagem de máquina, iniciou-se a rotina de testes a fim de avaliar o desempenho do classificador. Esta rotina consiste em realizar predições sobre o conjunto de imagens e comparar as classes preditas com a classe verdadeira conhecida., assim como a verificação se as pontuações atenderam o limite inferior de especificação (LSL). Estes resultados são utilizados como base de cálculo na comparação e avaliação do sistema proposto por meio de técnicas estatísticas e índice de capabilidade como descrito a seguir.
 
+## Modelo probabilístico do processo
 
+Ao realizar a tarefa de classificação de uma imagem qualquer, o modelo treinado retornará as probabilidades de a imagem pertencer a cada classe. O sistema em questão considera a classe predita como sendo a classe que contiver a maior probabilidade dentre as probabilidades retornadas pelo modelo. 
+
+No que diz respeito ao modelo probabilístico do sistema implementado neste trabalho, uma amostra é considerada o conjunto de classificações extraídas de uma rotina de teste aleatória. Cada classificação de uma amostra é considerada como sendo o elemento amostral, e deste é extraído características importantes inerentes ao processo, como a classe predita e sua probabilidade. A variável aleatória por sua vez, é definida como sendo a característica observada no elemento amostral, neste caso a probabilidade.
+
+Tendo em vista o conjunto de valores possíveis definidos no intervalo de [0, 1] de uma variável aleatória qualquer, definiu-se a distribuição beta para modelar a incerteza sobre a probabilidade de ocorrência de classificações com probabilidades inferiores ao limite estabelecido pelos requisitos do projeto.
+
+A função densidade de probabilidade da distribuição beta em que o limite inferior e superior são 0 e 1, respectivamente, é definida na Equação 1 a seguir (CATHERINE FORBES, 2010).
 
 
 
