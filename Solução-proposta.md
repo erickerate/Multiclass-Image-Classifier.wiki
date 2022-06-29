@@ -197,7 +197,7 @@ No que diz respeito ao modelo probabilístico do sistema implementado neste trab
 
 Tendo em vista o conjunto de valores possíveis definidos no intervalo de [0, 1] de uma variável aleatória qualquer, definiu-se a distribuição beta para modelar a incerteza sobre a probabilidade de ocorrência de classificações com probabilidades inferiores ao limite estabelecido pelos requisitos do projeto.
 
-A função densidade de probabilidade da distribuição beta em que o limite inferior e superior são 0 e 1, respectivamente, é definida na Equação 1 a seguir (CATHERINE FORBES, 2010).
+A função densidade de probabilidade da distribuição beta em que o limite inferior e superior são 0 e 1, respectivamente, é definida na Equação 1 a seguir<sup>[[5]](#ref5)</sup>.
 
 
 
@@ -227,3 +227,7 @@ A função densidade de probabilidade da distribuição beta em que o limite inf
      <a name="ref4">[4]</a>: Disponível em 
      <a href="https://docs.microsoft.com/en-us/dotnet/api/microsoft.ml.visioncatalog.imageclassification?view=ml-dotnet">ImageClassificationTrainer</a>
 </div>
+<div>
+     <a name="ref5">[5]</a>: CATHERINE FORBES, M. E. N. H. B. P. Statistical Distributions. 4ª. ed. [S.l.]: WILEY, 2010.
+</div>
+
