@@ -187,7 +187,7 @@ O objetivo desta interface é oferece a possibilidade de acompanhamento das ativ
 
 # Avaliação do sistema proposto
 
-
+Depois de ter finalizado o processo de construção do modelo de aprendizagem de máquina, iniciou-se a rotina de testes a fim de avaliar o desempenho do classificador. Esta rotina consiste em realizar predições sobre o conjunto de imagens e comparar as classes preditas com a classe verdadeira conhecida., assim como a verificação se as pontuações atenderam o limite inferior de especificação (LSL). Estes resultados são utilizados como base de cálculo na comparação e avaliação do sistema proposto por meio de técnicas estatísticas e índice de capabilidade como descrito a seguir.
 
 
 
