@@ -218,11 +218,11 @@ FIGURA 8 - CAMADAS DA ARQUITETURA CNN<sup>[[15]](#ref15)</sup>
 
 ![CAMADAS DA ARQUITETURA CNN](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Camadas%20da%20arquitetura%20CNN.png)
 
-Nas camadas convolucionais, a operação matemática de convolução é realizada entre a imagem de entrada e um filtro de um determinado tamanho. Este filtro é formado por pesos inicializados aleatoriamente, atualizando-se a cada nova entrada durante o processo. Ao aplicar o filtro sobre a imagem de entrada com stride (passos) de tamanho n, o produto escalar é obtido entre o filtro e as coordenadas espaciais da imagem de entrada em relação ao tamanho e posição do passo do filtro, denominado como mapa de recursos. As camadas convolucionais tipicamente aplicam uma função de ativação ReLU na saída para introduzir a não-linearidade ao modelo.<sup>[[15]](#ref15)</sup>.
+Nas camadas convolucionais, a operação matemática de convolução é realizada entre a imagem de entrada e um filtro de um determinado tamanho. Este filtro é formado por pesos inicializados aleatoriamente, atualizando-se a cada nova entrada durante o processo. Ao aplicar o filtro sobre a imagem de entrada com stride (passos) de tamanho n, o produto escalar é obtido entre o filtro e as coordenadas espaciais da imagem de entrada em relação ao tamanho e posição do passo do filtro, denominado como mapa de recursos. As camadas convolucionais tipicamente aplicam uma função de ativação _ReLU_ na saída para introduzir a não-linearidade ao modelo<sup>[[15]](#ref15)</sup>.
 
-As camadas de pooling são responsáveis por diminuir o tamanho do mapa de recursos convoluído para reduzir os custos computacionais. Portanto, assim como na convolução, é escolhido um filtro a ser aplicado por toda a saída da camada anterior, responsável por resumir toda a informação em um único valor através de métodos conhecidos como _Sumarização_.
+As camadas de pooling são responsáveis por diminuir o tamanho do mapa de recursos convoluído para reduzir os custos computacionais. Portanto, assim como na convolução, é escolhido um filtro a ser aplicado por toda a saída da camada anterior, responsável por resumir toda a informação em um único valor através de métodos conhecidos como _Sumarização_<sup>[[15]](#ref15)</sup>.
 
-Por fim, as camadas totalmente conectadas recebem as saídas das camadas anteriores e suas saídas são N neurônios, com N sendo a quantidade de classes do seu modelo para realizar a tarefa de classificação.
+Por fim, as camadas totalmente conectadas recebem as saídas das camadas anteriores e suas saídas são N neurônios. Uma funcão de ativação _Softmax_ é utilizada para gerar um valor entre 0 e 1 para cada neurônio. Esses valores representam as probabilidades de cada classe na tarefa de classificação<sup>[[15]](#ref15)</sup>.
 
 Após a conceituação das características de uma CNN, deu-se início a abordagem das redes neurais residuais.
 
