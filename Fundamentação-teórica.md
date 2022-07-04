@@ -23,7 +23,7 @@ Os autores propuseram um modelo artificial matemático baseado nos neurônios bi
 
 Conforme ilustra a FIGURA 2 a seguir, o neurônio artificial é uma estrutura lógico-matemática que procura simular a forma, o comportamento e as funções de um neurônio biológico, conforme descrito na sessão anterior. A grosso modo, pode-se associar os dendritos aos sinais entrada, o corpo celular ao neurônio junto a sua função de ativação e o axônio à saída.
 
-FIGURA 2 - MODELO DO NEURÔNIO ARTIFICIAL PROPOSTO POR MCCULLOCH E PITTS<sup>[[2]](#ref2)</sup> 
+FIGURA 2 - MODELO DO NEURÔNIO ARTIFICIAL PROPOSTO POR MCCULLOCH E PITTS<sup>[[18]](#ref18)</sup> 
 ![Modelo de neurônio artificial](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Neur%C3%B4nio%20artificial.png)
 
 Os dendritos são os sinais de entrada, cujas ligações com o corpo celular, associadamente chamado de neurônio artificial, são realizadas através de canais de comunicação que estão associados à um determinado peso sináptico. Os estímulos captados pelas entradas são processados pelo neurônio artificial e o limiar de ativação do neurônio biológico é substituído pela função de transferência<sup>[[1]](#ref2)</sup>.
@@ -319,4 +319,7 @@ A capabilidade pode ser especificada por meio de índices que quantificam o nív
 </div>
 <div>
      <a name="ref17">[17]</a>: KANE, V. E. Process capability indices. Journal of quality technology, v. 18, n. 1, p. 41--52, 1986.
+</div>
+<div>
+     <a name="ref18">[18]</a>: ELGENDY, M. Deep Learning for Vision Systems. Shelter Island: MANNING, 2020.
 </div>
