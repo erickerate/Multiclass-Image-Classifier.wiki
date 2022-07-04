@@ -2,4 +2,4 @@ A viabilidade de um sistema de visão computacional mediante a tarefa de classif
 
 FIGURA 1 - RELATÓRIO TÉCNICO DE CAPABILIDADE
 
-![RELATÓRIO TÉCNICO DE CAPABILIDADE](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/OPERA%C3%87%C3%95ES%20INICIAIS%20DE%20CONVOLU%C3%87%C3%83O%20E%20SUMARIZA%C3%87%C3%83O.png)
+![RELATÓRIO DE CAPABILIDADE](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Relat%C3%B3rio%20de%20capabilidade.png)
