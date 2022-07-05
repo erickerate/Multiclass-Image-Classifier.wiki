@@ -34,18 +34,16 @@ Com a definição do neurônio artificial, deu-se início às pesquisas sobre as
 
 # Redes Neurais Artificiais
 
-As Redes Neurais Artificiais (RNA) são sistemas paralelos distribuídos, compostos por neurônios dispostos em uma topologia com várias camadas, que podem ser classificadas em: camadas de entrada, onde os padrões do exterior são expostos à rede; camada oculta, onde é feito o processamento; e a camada de saída, onde o resultado do processamento é apresentado. As diferentes possibilidades de conexões entre as camadas de neurônios podem gerar diversas topologias ou arquiteturas distintas<sup>[[1]](#ref2)</sup>. A FIGURA 3 a seguir representa um destes tipos de topologias, na qual a Rede Neural Artificial possui apenas uma cada oculta.
+As Redes Neurais Artificiais (RNA) são sistemas paralelos distribuídos, compostos por neurônios dispostos em uma topologia com várias camadas, que podem ser classificadas em: camadas de entrada, onde os padrões do exterior são expostos à rede; camada oculta, onde é feito o processamento; e a camada de saída, onde o resultado do processamento é apresentado. As diferentes possibilidades de conexões entre as camadas de neurônios podem gerar diversas topologias ou arquiteturas distintas<sup>[[2]](#ref2)</sup>. A FIGURA 3 a seguir representa um destes tipos de topologias, na qual a Rede Neural Artificial possui apenas uma cada oculta.
 
 FIGURA 3 - REDE NEURAL ARTIFICIAL COM UMA CAMADA OCULTA<sup>[[2]](#ref2)</sup>
 ![Rede neural artificial com uma camada oculta](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Rede%20neural%20artificial%20com%20uma%20cama%20oculta.png)
 
 As redes neurais possuem dois modos de operação, conhecidos como Feedforward e Propagation, conforme ilustra a FIGURA 4 a seguir
 
-FIGURA 4 - MODOS DE OPERAÇÃO DAS REDES NEURAIS
+FIGURA 4 - MODOS DE OPERAÇÃO DAS REDES NEURAIS<sup>[[19]](#ref19)</sup>
 
 ![Modos de operação das redes neurais artificiais](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Modos%20de%20opera%C3%A7%C3%A3o%20das%20redes%20neurais%20artificiais.png)
-
-FONTE: O autor (2022).
 
 O modo Feedforward consiste em apresentar um padrão para as unidades de entrada e propagar estes sinais pela rede, produzindo as saídas das unidades ocultas. Já o modo Propagation consiste em apresentar um padrão de entrada para as unidades de entrada, assim como um padrão de saída desejado para a camada de saída, e por fim alterar os parâmetros da rede para tornar a saída real mais próxima à de destino.
 
@@ -322,4 +320,7 @@ A capabilidade pode ser especificada por meio de índices que quantificam o nív
 </div>
 <div>
      <a name="ref18">[18]</a>: ELGENDY, M. Deep Learning for Vision Systems. Shelter Island: MANNING, 2020.
+</div>
+<div>
+     <a name="ref19">[19]</a>: GHOLIZADEH, S.; ZHOU, N. Model Explainability in Deep Learning Based, 14 jun. 2021. 12.
 </div>
