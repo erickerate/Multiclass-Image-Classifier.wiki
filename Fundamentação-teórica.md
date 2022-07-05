@@ -43,7 +43,7 @@ As redes neurais possuem dois modos de operação, conhecidos como Feedforward e
 
 FIGURA 4 - MODOS DE OPERAÇÃO DAS REDES NEURAIS<sup>[[19]](#ref19)</sup>
 
-![Modos de operação das redes neurais artificiais](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Modos%20de%20opera%C3%A7%C3%A3o%20das%20redes%20neurais%20artificiais.png)
+![Modos de operação das redes neurais artificiais](https://github.com/erickerate/Multiclass-Image-Classifier/blob/main/assets/Modos%20de%20opera%C3%A7%C3%A3o%20RNA.png)
 
 O modo Feedforward consiste em apresentar um padrão para as unidades de entrada e propagar estes sinais pela rede, produzindo as saídas das unidades ocultas. Já o modo Propagation consiste em apresentar um padrão de entrada para as unidades de entrada, assim como um padrão de saída desejado para a camada de saída, e por fim alterar os parâmetros da rede para tornar a saída real mais próxima à de destino.
 
